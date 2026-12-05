@@ -1,76 +1,40 @@
 {
-  "version": 6,
+  "version": 7,
   "title": "Regularity of plurisubharmonic exhaustions and related problems",
   "publication_mode": "rebuilt",
-  "publication_origin": "Version 6 rebuilt with the authors' original MiKTeX XeLaTeX engine after restoring the two quotation marks on page 2.",
+  "publication_origin": "Rebuilt from the corrected Version 7 source with three XeLaTeX passes.",
   "source": {
     "path": "papers/src/main.tex",
-    "sha256": "163f1aaa1041e09de34119c3ef2071e7780bec4c0859ee9b7b98c388915c586b",
-    "bytes": 156949
+    "sha256": "4be7d56fe435d4ca4e9ddc0d43534fbc6b8731d029ae275f62c14c41c3619807",
+    "bytes": 134359
   },
   "pdf": {
-    "path": "papers/paper_v6.pdf",
-    "sha256": "bcd690efa9a9d6922ba3e86522079d4f60f07885e9062beded169ea8f8479f85",
-    "bytes": 327325,
-    "pages": 45
-  },
-  "intake_source": {
-    "path": "paper_CX.tex",
-    "sha256": "f0bc534fb375c4f741b3ee9661597f8ec7fb635b61194a2c24c7f65a0eb5ae95",
-    "bytes": 156951
-  },
-  "intake_pdf": {
-    "path": "paper_CX.pdf",
-    "sha256": "1a4b3654aaf6d3d7d1095a75e3f63e4d3decc32bc2df3e2fb5e2c18077928234",
-    "bytes": 327220,
-    "pages": 45
+    "path": "papers/paper_v7.pdf",
+    "sha256": "34b3581235e4ae9bb9b0773b590bf28dc3fecd3eaa4ed320f3e34046eb203162",
+    "bytes": 293134,
+    "pages": 36
   },
   "revision": {
-    "date": "2026-11-21",
-    "initial_version_6_commit": "f5ea6ca596d06765bb40ea49fdb1b233e64d110c",
-    "manuscript_date": "2026-11-13",
-    "version": 6,
-    "previous_pages": 40,
-    "revised_pages": 45,
+    "date": "2026-12-05",
+    "manuscript_date": "2026-12-04",
+    "version": 7,
+    "previous_pages": 45,
+    "revised_pages": 36,
     "sections": 6,
-    "unique_labels": 107,
-    "bibliography_entries": 22,
-    "release_notes": "CHANGES_V6.md"
+    "unique_labels": 81,
+    "bibliography_entries": 29,
+    "release_notes": "CHANGES_V7.md"
   },
-  "built_at_utc": "2026-11-21T02:15:04+00:00",
-  "passes": 3,
   "engine": "xelatex",
-  "compiler": "XeTeX 3.141592653-2.6-0.999998 (MiKTeX 26.5)",
-  "pdf_producer": "MiKTeX-dvipdfmx (20260404)",
+  "compiler": "XeTeX 3.141592653-2.6-0.999998 (TeX Live 2026)",
+  "pdf_producer": "xdvipdfmx (20260317)",
   "technical_checks": [
-    "SHA-256 and byte counts of the corrected source and published PDF",
-    "opening and closing double quotation marks confirmed in the text and rendering of page 2",
-    "all 45 rendered pages compared to the initial Version 6 PDF, with differences confined to two lines on page 2",
-    "title-page date, 267 link annotations and named destinations preserved",
-    "embedded bibliography, citations, labels, and table of contents",
-    "source compiled separately with XeLaTeX and pdfLaTeX",
-    "versioned release files, supporting notes, repository links, and preserved archive"
-  ],
-  "mathematical_verification": "The release checks verify file integrity and typesetting. The authors' statements are summarized in CHANGES_V6.md.",
-  "engine_checks": [
-    {
-      "engine": "xelatex",
-      "compiler": "XeTeX 3.141592653-2.6-0.999998 (TeX Live 2026)",
-      "date": "2026-11-21",
-      "passes": 3,
-      "pages": 45,
-      "warnings": []
-    },
-    {
-      "engine": "pdflatex",
-      "compiler": "pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026)",
-      "date": "2026-11-21",
-      "passes": 3,
-      "pages": 45,
-      "warnings": [
-        "epstopdf reports that shell escape is disabled."
-      ]
-    }
+    "SHA-256 and byte counts of the published source and PDF",
+    "Both dimension cutoffs in the printed introduction and page 4 in the backreferences to [24]",
+    "All six section destinations agree with the table of contents",
+    "All 210 internal links in the published PDF resolve to named destinations",
+    "No unresolved-reference placeholders in the extracted PDF text",
+    "Three-pass XeLaTeX and pdfLaTeX builds produced 36 pages with resolved references and no box warnings"
   ],
   "supporting_files": [
     {
@@ -493,6 +457,120 @@
         "bytes": 15705
       },
       "source_commit": "53d935079458381a38ad2ae4a68041ddab6114d7"
+    },
+    {
+      "version": 6,
+      "title": "Regularity of plurisubharmonic exhaustions and related problems",
+      "publication_mode": "rebuilt",
+      "publication_origin": "Version 6 rebuilt with the authors' original MiKTeX XeLaTeX engine after restoring the two quotation marks on page 2.",
+      "source": {
+        "path": "archive/version-6-2026-11-21/main.tex",
+        "sha256": "163f1aaa1041e09de34119c3ef2071e7780bec4c0859ee9b7b98c388915c586b",
+        "bytes": 156949
+      },
+      "pdf": {
+        "path": "papers/paper_v6.pdf",
+        "sha256": "bcd690efa9a9d6922ba3e86522079d4f60f07885e9062beded169ea8f8479f85",
+        "bytes": 327325,
+        "pages": 45
+      },
+      "intake_source": {
+        "path": "paper_CX.tex",
+        "sha256": "f0bc534fb375c4f741b3ee9661597f8ec7fb635b61194a2c24c7f65a0eb5ae95",
+        "bytes": 156951
+      },
+      "intake_pdf": {
+        "path": "paper_CX.pdf",
+        "sha256": "1a4b3654aaf6d3d7d1095a75e3f63e4d3decc32bc2df3e2fb5e2c18077928234",
+        "bytes": 327220,
+        "pages": 45
+      },
+      "revision": {
+        "date": "2026-11-21",
+        "initial_version_6_commit": "f5ea6ca596d06765bb40ea49fdb1b233e64d110c",
+        "manuscript_date": "2026-11-13",
+        "version": 6,
+        "previous_pages": 40,
+        "revised_pages": 45,
+        "sections": 6,
+        "unique_labels": 107,
+        "bibliography_entries": 22,
+        "release_notes": "CHANGES_V6.md"
+      },
+      "built_at_utc": "2026-11-21T02:15:04+00:00",
+      "passes": 3,
+      "engine": "xelatex",
+      "compiler": "XeTeX 3.141592653-2.6-0.999998 (MiKTeX 26.5)",
+      "pdf_producer": "MiKTeX-dvipdfmx (20260404)",
+      "technical_checks": [
+        "SHA-256 and byte counts of the corrected source and published PDF",
+        "opening and closing double quotation marks confirmed in the text and rendering of page 2",
+        "all 45 rendered pages compared to the initial Version 6 PDF, with differences confined to two lines on page 2",
+        "title-page date, 267 link annotations and named destinations preserved",
+        "embedded bibliography, citations, labels, and table of contents",
+        "source compiled separately with XeLaTeX and pdfLaTeX",
+        "versioned release files, supporting notes, repository links, and preserved archive"
+      ],
+      "mathematical_verification": "The release checks verify file integrity and typesetting. The authors' statements are summarized in CHANGES_V6.md.",
+      "engine_checks": [
+        {
+          "engine": "xelatex",
+          "compiler": "XeTeX 3.141592653-2.6-0.999998 (TeX Live 2026)",
+          "date": "2026-11-21",
+          "passes": 3,
+          "pages": 45,
+          "warnings": []
+        },
+        {
+          "engine": "pdflatex",
+          "compiler": "pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026)",
+          "date": "2026-11-21",
+          "passes": 3,
+          "pages": 45,
+          "warnings": [
+            "epstopdf reports that shell escape is disabled."
+          ]
+        }
+      ],
+      "manifest": {
+        "path": "archive/version-6-2026-11-21/build_manifest.json",
+        "sha256": "add53a905ac63e0a3d4e09ffdb8dc9d1dfba35a2f3c865ab8848def98028c4c4",
+        "bytes": 20402
+      },
+      "source_commit": "1b5f01d58e0b29629c64803f38d3d03eea40d6ad"
     }
-  ]
+  ],
+  "engine_checks": [
+    {
+      "engine": "xelatex",
+      "compiler": "XeTeX 3.141592653-2.6-0.999998 (TeX Live 2026)",
+      "date": "2026-12-05",
+      "passes": 3,
+      "pages": 36,
+      "warnings": []
+    },
+    {
+      "engine": "pdflatex",
+      "compiler": "pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026)",
+      "date": "2026-12-05",
+      "passes": 3,
+      "pages": 36,
+      "warnings": [
+        "epstopdf reports that shell escape is disabled."
+      ]
+    }
+  ],
+  "intake_source": {
+    "path": "psh-exhaustion.tex",
+    "sha256": "9f8ea61c9c21f5909ae56b79470b398220c14df2d4ac1933d03c65f98436877b",
+    "bytes": 134326
+  },
+  "intake_pdf": {
+    "path": "psh-exhaustion.pdf",
+    "sha256": "b91a6e7d6a7f95375d730e0e08e581663332e899ce3509f57faa56f367f7da84",
+    "bytes": 292962,
+    "pages": 36
+  },
+  "passes": 3,
+  "built_at_utc": "2026-12-05T01:25:30+00:00"
 }

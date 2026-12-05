@@ -2,7 +2,7 @@
 
 ## 21 November 2026 — version 6 publication
 
-The [release notes](../../CHANGES_V6.md) compare the manuscript with Version 5. The [verification record](../../verification/README.md) documents the restored quotation marks around “continuous semipositive Hermitian metric” and the checks on the corrected Version 6 PDF.
+The [release notes](../../CHANGES_V6.md) compare the manuscript with Version 5. The [Version 6 verification record](https://github.com/chen-zhijian/psh-exhaustion/blob/1b5f01d58e0b29629c64803f38d3d03eea40d6ad/verification/README.md) documents the restored quotation marks around “continuous semipositive Hermitian metric” and the checks on the corrected Version 6 PDF.
 
 ## 8 November 2026 — version 5 publication
 

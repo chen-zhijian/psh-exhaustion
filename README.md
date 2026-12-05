@@ -1,25 +1,25 @@
 # Regularity of plurisubharmonic exhaustions and related problems
 
-**Zhijian Chen and Bo Xiao** · Version 6 · Manuscript dated 13 November 2026 · Published here 21 November 2026
+**Zhijian Chen and Bo Xiao** · Version 7 · 36 pages · Published 5 December 2026
 
-[Read the paper (45 pages)](papers/paper_v6.pdf) · [LaTeX source](papers/src/main.tex) · [Changes in Version 6](CHANGES_V6.md) · [Personal website](https://chen-zhijian.github.io/)
+[Read the paper](papers/paper_v7.pdf) · [LaTeX source](papers/src/main.tex) · [Changes in Version 7](CHANGES_V7.md) · [Personal website](https://chen-zhijian.github.io/)
 
-The paper answers Nakano’s smoothing question negatively in dimension three. It constructs quasi-projective and non-Kähler threefolds with locally Lipschitz plurisubharmonic (psh) exhaustions on which no $C^1$ psh exhaustion exists.
+Nakano asked whether a complex manifold admitting a continuous plurisubharmonic (psh) exhaustion also admits a smooth one. In dimension two, Theorem 1.3 treats every connected normal complex surface. An arbitrary psh exhaustion on the surface, or on one proper resolution, suffices. The smooth exhaustion can be chosen to equal the real part of a holomorphic function near each singular point. Section 5 incorporates the main result of the former companion paper *Regularization of plurisubharmonic exhaustions on complex surfaces*.
 
-In dimension two, a continuous psh exhaustion can be replaced by a smooth one on the complement of a nonzero effective Weil divisor in a normal compact connected Kähler surface, and on every normal complex quasi-projective surface. A cuspidal projective example shows that a reduced irreducible surface can fail this conclusion. This manuscript leaves the unrestricted smoothing question for smooth complex surfaces open.
+In dimension three, Theorems 1.1 and 1.2 give quasi-projective and non-Kähler examples admitting locally Lipschitz psh exhaustions for which every $C^1$ psh function fails to be an exhaustion.
 
-For a holomorphic vector bundle over a compact complex manifold, the higher-rank criterion relates exhaustions on the dual total space to semipositive metrics on the tautological line bundle over the projectivized dual. The holomorphic convexity criterion over a Stein base now allows a discontinuous psh exhaustion, including one taking the value $-\infty$.
+The paper also relates psh exhaustions on dual bundles to Hermitian metrics with plurisubharmonic weights. Theorem 1.4 gives a holomorphic convexity criterion for reduced complex spaces with a psh exhaustion and a holomorphic map to a Stein space whose reduced fibers have only compact or Stein irreducible components.
 
 ## Versions and supporting material
 
-- [Version 5](papers/paper_v5.pdf), [Version 4](papers/paper_v4.pdf), [Version 3](papers/paper_v3.pdf), [Version 2](papers/paper_v2.pdf), and [Version 1](papers/paper_v1.pdf). Earlier sources and release records are listed in the [archive](archive/README.md).
+- Earlier PDFs are available for [Version 6](papers/paper_v6.pdf), [Version 5](papers/paper_v5.pdf), [Version 4](papers/paper_v4.pdf), [Version 3](papers/paper_v3.pdf), [Version 2](papers/paper_v2.pdf), and [Version 1](papers/paper_v1.pdf). The [archive](archive/README.md) identifies their sources.
 - The [supporting notes](supporting_notes/) contain the Grauert regularity and radius-criterion documents integrated into Version 3.
-- The [review records](prompts_and_logs/review_notes/README.md) include earlier mathematical and editorial audits.
-- The [verification notes](verification/README.md) and [release manifest](verification/build_manifest.json) document the corrected source, rebuilt PDF and compilation checks.
+- The [review records](prompts_and_logs/review_notes/README.md) document earlier mathematical and editorial work.
+- The [verification notes](verification/README.md) describe the build and the [release manifest](verification/build_manifest.json) records the source and PDF checksums.
 
 ## Build and verify
 
-With Python 3 and a TeX distribution installed, run the following from the repository root.
+Run these commands from the repository root with Python 3 and a TeX distribution installed.
 
 ```sh
 python verification/scripts/verify.py
@@ -27,6 +27,4 @@ python verification/scripts/build.py
 python verification/scripts/build.py --engine pdflatex
 ```
 
-The default XeLaTeX build writes to `build/xelatex/`. The alternate pdfLaTeX build writes to `build/`. The published Version 6 PDF was rebuilt after correcting the quotation marks around “continuous semipositive Hermitian metric” in the introduction. See the [verification notes](verification/README.md) for the build details.
-
-See [LICENSE-NOTICE.md](LICENSE-NOTICE.md) for licensing status.
+The default XeLaTeX build writes to `build/xelatex/`. The pdfLaTeX build writes to `build/`. See the [licensing notice](LICENSE-NOTICE.md) for reuse information.

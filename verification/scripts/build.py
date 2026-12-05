@@ -19,7 +19,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / "papers/src/main.tex"
-PUBLISHED = ROOT / "papers/paper_v6.pdf"
+PUBLISHED = ROOT / "papers/paper_v7.pdf"
 MANIFEST = ROOT / "verification/build_manifest.json"
 OUTPUT = ROOT / "build"
 

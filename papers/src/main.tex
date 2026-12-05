@@ -1,4 +1,4 @@
-% Revised November 12, 2026.
+% Revised December 3, 2026.
 \documentclass[11pt]{amsart}
 
 \usepackage[margin=1.15in]{geometry}
@@ -50,20 +50,16 @@
 
 \title[Regularity of plurisubharmonic exhaustions]{Regularity of
 plurisubharmonic exhaustions and related problems}
-\author{Zhijian Chen}
-\address{Institute of Mathematics, Academy of Mathematics and Systems Science, Chinese Academy of Sciences, Beijing 100190, China}
+\author[Zhijian Chen]{Zhijian Chen\textsuperscript{1}}
+\address{\textsuperscript{1}Institute of Mathematics, Academy of Mathematics and Systems Science, Chinese Academy of Sciences, Beijing 100190, China}
 \email{chenzhijian@amss.ac.cn}
-\author{Bo Xiao}
-\address{School of Mathematical Sciences, University of Chinese Academy of Sciences, Beijing, China}
+\author[Bo Xiao]{Bo Xiao\textsuperscript{2}}
+\address{\textsuperscript{2}School of Mathematical Sciences, University of Chinese Academy of Sciences, Beijing, China}
 \email{xb1994@amss.ac.cn}
 \date{\today}
-\subjclass[2020]{Primary 32U10;
-Secondary 32E05, 32L15, 32Q15, 32U40}
+\subjclass[2020]{Primary 32U10; Secondary 32C20, 32E05, 32L15}
 
-\keywords{Plurisubharmonic exhaustion, weak completeness,
-Lipschitz regularity, semipositive Hermitian metric,
-holomorphic convexity, divisor complement,
-K\"ahler surface, Ueda theory}
+\keywords{Plurisubharmonic exhaustions, Lelong-pseudoconvexity, weak $1$-completeness, Lipschitz regularity, semipositive Hermitian metrics, normal complex surfaces, holomorphic convexity}
 
 \setcounter{tocdepth}{1}
 % Retain normal section spacing after the contents, without amsart's extra skip.
@@ -74,28 +70,21 @@ K\"ahler surface, Ueda theory}
 \begin{document}
 
 \begin{abstract}
-We construct Lelong-pseudoconvex but not weakly 1-complete threefolds,
-answering negatively Nakano's question. We show the affirmative side for divisor complements in normal
-compact K\"ahler surfaces. For total spaces of dual bundles, a regularity criterion is shown for psh exhaustions, alongside the seminegative converse due to Ohsawa.
-We also generalize V\^{\i}j\^{\i}itu's holomorphic convexity criterion and
-give a higher-dimensional analogue of Ohsawa's criterion.
+We construct Lelong-pseudoconvex but not weakly 1-complete threefolds, answering negatively Nakano's question. For normal complex surfaces we prove that an arbitrary psh exhaustion can be replaced by a smooth one. For total spaces of dual bundles, a regularity criterion is shown for psh exhaustions, alongside the seminegative converse due to Ohsawa.
+We also generalize V\^{\i}j\^{\i}itu's holomorphic convexity criterion and give a higher-dimensional analogue of Ohsawa's criterion.
 \end{abstract}
 \maketitle
 \tableofcontents
 
 \section{Introduction to the main results and applications}\label{sec:intro}
 
-A \emph{plurisubharmonic (psh) exhaustion} of a  complex
-space $X$ is a psh function
-\[
-\rho:X\to[-\infty,\infty)
-\]
-such that
-$\{\rho<c\}\Subset X$ for every $c\in\R$.
-We call $X$ \emph{weakly $1$-complete}, or \emph{weakly
-pseudoconvex}, if it admits a smooth psh exhaustion. Here smooth functions are understood locally
-as restrictions of smooth functions under holomorphic embeddings into
-complex Euclidean spaces. The starting point of our research is the following:
+A \emph{plurisubharmonic (psh) exhaustion} of a complex space $X$ is a
+psh function $\rho:X\to[-\infty,\infty)$ such that
+$\{\rho<c\}\Subset X$ for every $c\in\R$. We call $X$ \emph{weakly
+$1$-complete}, or \emph{weakly pseudoconvex}, if it admits a smooth psh
+exhaustion. A smooth function on a complex space is locally the restriction
+of a smooth function in an ambient complex Euclidean space.
+We consider the following question.
 
 Does every complex manifold with a continuous psh exhaustion also admit a smooth one?
 
@@ -103,7 +92,15 @@ We first learned of the continuous-to-smooth problem for psh exhaustions from Pr
 During our subsequent research, we learned that Nakano had already posed the same question.
 Nakano asked in 1980 \cite[\S I.1, Problem~1]{Wakabayashi1980} whether \emph{Lelong-pseudoconvex} manifolds are weakly $1$-complete, where Lelong-pseudoconvexity is defined by admitting a continuous
 psh exhaustion.
-Notably, in Demailly's thesis \cite{Demailly1982}, it allows any psh exhaustion in the definition of weak pseudoconvexity.
+
+A related approximation question was answered negatively by Forn\ae ss and
+Stens\o nes in their \emph{Lectures on Counterexamples in Several Complex
+Variables} \cite[Theorem~15.1]{FornaessStensones1987}: on a complex manifold, a
+continuous psh function need not be a pointwise limit of $C^1$ psh functions.
+Their example concerns a function that is not an exhaustion and therefore does
+not settle Nakano's question.
+
+In his thesis Demailly allows an arbitrary psh exhaustion in the definition of weak pseudoconvexity \cite{Demailly1982}.
 On a K\"ahler manifold, a continuous psh exhaustion already gives a complete K\"ahler metric, as needed for his $L^2$ estimates for solving $\barp u=f$ \cite[Theorems~1.3 and~4.1]{DemaillyL2}.
 
 \subsection{Main Results}
@@ -145,114 +142,67 @@ a compact complex manifold and every class $\mathcal R$ in
 The metric obstruction on $L$ therefore rules out every
 $C^1$ psh exhaustion of $M$.
 
-Without a regularity assumption, the corresponding condition
-is the existence of locally bounded psh metric weights on $L$
-(Proposition~\ref{prop:bounded-weight-criterion}).
-For a vector bundle $E$ over a compact complex manifold,
-the analogous criteria for $\Tot(E^*)$ concern $\OO_P(1)$,
-where $P=\PP_{\mathrm{lines}}(E^*)$: the $C^r$ and local
-H\"older classes are preserved, while arbitrary psh exhaustions
-correspond to locally bounded psh weights
-(Corollaries~\ref{cor:vector-bundle-criterion}
-and~\ref{cor:vector-bundle-bounded-weights}).
+In the higher-rank case, applying the line bundle criterion to $\OO_{\PP(E^*)}(1)$, we deduce in Corollary~\ref{cor:vector-bundle-criterion} that
+$\Tot(E^*)$ admits a psh exhaustion of the regularity class $\mathcal R$ if and only if $\OO_{\PP(E^*)}(1)$ admits a semipositive Hermitian metric of $\mathcal R$. Moreover, without a regularity
+assumption on the exhaustion, the corresponding conditions are the existence of locally bounded psh metric weights on $L$ and on $\OO_{\PP(E^*)}(1)$ respectively
+(Proposition~\ref{prop:bounded-weight-criterion} and Corollary~\ref{cor:vector-bundle-bounded-weights}).
 
-Taking the product of $M$ with a Hopf surface $H$ gives a
-five-dimensional non-K\"ahler counterexample. Since $H$ is compact,
-projection to $M$ pulls its locally Lipschitz psh exhaustion back to
-an exhaustion of $M\times H$. A $C^1$ psh exhaustion would restrict
-to one on the closed slice $M\times\{h\}$, and a K\"ahler form would
-restrict to one on $\{m\}\times H$. To obtain a non-K\"ahler
-counterexample in dimension three, we use a modification with a
-compact center.
+Note that the threefold in Theorem~\ref{thm:main} is quasi-projective and hence K\"ahler. To get a non-K\"ahler example, one can take its
+product with a Hopf surface $H$, which gives an example in dimension five.
+To stay in dimension three, we can modify $M$ over a single point.
 
 \begin{theorem}\label{thm:nonkahler-threefold}
-Let $M$ be the threefold in Theorem~\ref{thm:main}.
-For every $x\in M$ there is a smooth non-K\"ahler threefold $N$ and a
-proper holomorphic modification $\mu:N\to M$ such that
+Let $M$ be as in Theorem~\ref{thm:main}. For every $x\in M$,
+there is a proper modification of threefolds $\mu:N\to M$ such that $N$ is
+non-K\"ahler and the restriction
 \[
-N\setminus\mu^{-1}(x)\simeq M\setminus\{x\}.
+ \mu:N\setminus\mu^{-1}(x)\longrightarrow M\setminus\{x\}
 \]
-The threefold $N$ admits a psh exhaustion of class $C^{0,1}_{\mathrm{loc}}$
-but no psh exhaustion of class $C^{1,0}_{\mathrm{loc}}$.
+is biholomorphic. In particular, $N$ admits a locally Lipschitz psh
+exhaustion but no $C^1$ psh exhaustion.
 \end{theorem}
 
-We first blow up $x$ and choose a line and a conic in the exceptional
-plane. Following Hironaka's construction \cite[\S6]{Barlet2015}, we
-blow up these curves in opposite orders near their two intersection
-points. Two exceptional rational curves then have homology classes
-whose sum is zero, which rules out a K\"ahler form on $N$.
-The locally Lipschitz psh exhaustion of $M$ pulls back to $N$.
-Conversely, a $C^1$ psh exhaustion of $N$ could be made constant
-near $\mu^{-1}(x)$ by composing it with a smooth convex nondecreasing
-function tending to infinity. It would then descend to a $C^1$ psh
-exhaustion of $M$ (Proposition~\ref{prop:compact-modification}).
-
-It remains open whether every Lelong-pseudoconvex complex manifold of
-dimension two is weakly $1$-complete. The next theorem rules
-out counterexamples among complements of divisors in normal compact
-K\"ahler surfaces and, in particular, among normal quasi-projective
-surfaces.
+Next, we prove that Nakano's question has an affirmative answer in dimension two, even when the given exhaustion is discontinuous.
+The following result for normal surfaces will be shown in section~\ref{sec:surfaces}.
 
 \begin{theorem}\label{thm:surface-introduction}
-Let $S$ be a normal compact connected K\"ahler surface and $D\ne0$
-an effective Weil divisor. If $S\setminus\supp D$ admits a continuous
-psh exhaustion, it admits a smooth one. Consequently, the same
-implication holds for every normal complex quasi-projective surface.
+Let $Y$ be a connected normal complex surface. The following conditions
+are equivalent.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+\item $Y$ admits a psh exhaustion.
+\item There is a proper resolution $\pi:X\to Y$ such that $X$ admits
+a psh exhaustion.
+\item $Y$ admits a smooth psh exhaustion $\psi$ with the following
+property. For each $p\in Y_{\rm sing}$ there are a neighborhood $B$
+of $p$ and a function $g\in\OO_Y(B)$ such that
+$\psi|_B=\operatorname{Re}g$.
+\end{enumerate}
+In particular, for $\psi$ in \textup{(iii)}, $\psi\circ\pi$ is a smooth
+psh exhaustion on $X$ for every proper resolution $\pi:X\to Y$.
 \end{theorem}
 
-We first prove the assertion when $S$ is smooth, constructing a
-smooth exhaustion of $X=S\setminus\supp D$ in two cases.
-If $X$ is a modification of a Stein space, we pull back a smooth
-strictly psh exhaustion from that space. Otherwise we average positive $\partial\barp$-closed currents
-supported on levels of an exhaustion. The resulting current has zero
-Lelong numbers and compact support in $X$. Using the current theorem
-of Dinh--Nguy\^en--Sibony \cite{DNS22} and the Hodge index theorem,
-we show that there exists a divisor $A=\sum_j a_jD_j$ with positive
-integer coefficients such that
-\[
-\supp A=\supp D,\qquad A^2=0,\qquad
-\OO_S(A)\text{ is unitary flat near }D.
-\]
-Let $s_A$ be the canonical section of $\OO_S(A)$ and $h$ a flat
-Hermitian metric on this bundle near $\supp D$. The function $-\log\|s_A\|_h^2$
-is pluriharmonic on a punctured neighborhood of $\supp D$ and tends
-uniformly to $+\infty$ on approach to $\supp D$. This is the
-\emph{pluriharmonic logarithmic collar} from which we construct the
-smooth exhaustion.
-For normal $S$, we apply this smooth result on a compact K\"ahler
-resolution. Since a normal surface has isolated singularities, the
-resolution is biholomorphic over $X$ outside a finite set. Composing
-the smooth exhaustion upstairs with a smooth convex nondecreasing
-function makes it constant near the exceptional fibers over that
-set, so it descends smoothly to $X$
-(Proposition~\ref{prop:compact-modification} and
-Corollary~\ref{cor:normal-divisor-regularization}).
+On a resolution $\pi:X\to Y$ of a normal surface, we choose the smooth
+exhaustion to be pluriharmonic near the exceptional fibers. Near each such
+fiber it has the form $\operatorname{Re}(g\circ\pi)$ with $g$ holomorphic
+on $Y$ near the singular point (Lemma~\ref{lem:surface-fiber-descent}).
+Proposition~\ref{prop:weak-normal-surfaces} gives separate weakly normal
+examples in which \textup{(ii)}$\Rightarrow$\textup{(i)} and
+\textup{(i)}$\Rightarrow$\textup{(iii)} fail. The second surface admits a
+smooth psh exhaustion. Condition \textup{(iii)} would force its singular
+line $\C$ to admit a harmonic exhaustion. For reduced surfaces with compact singular
+locus the three conditions are again equivalent
+(Remark~\ref{rem:compact-singular-surfaces}).
 
-For a single smooth connected boundary curve $C$ in a smooth compact
-K\"ahler surface $S$, the self-intersection
-$C^2=\deg N_{C/S}$ and the holomorphic functions
-on $X=S\setminus C$ are related by
-\[
- C^2<0\quad\Longrightarrow\quad\OO(X)=\C
-      \quad\Longrightarrow\quad C^2\le0.
-\]
-Indeed, when $C^2<0$, Grauert's contraction criterion
-\cite[\S4, 8(e)]{Grauert1962} identifies $X$ with the complement of
-a point in a compact normal surface, and every holomorphic function
-extends across that point. When $C^2>0$, the curve $C$ is nef and
-$(K_S-mC)\cdot C<0$ for $m$ large. Serre duality and Riemann--Roch
-then give $h^0(S,\OO_S(mC))>1$. Dividing a section independent
-of $s_C^m$ by $s_C^m$ gives a nonconstant holomorphic function on $X$.
+Ohsawa proved that a connected noncompact weakly $1$-complete smooth
+surface is holomorphically convex if and only if it admits a
+nonconstant holomorphic function
+\cite[Proposition~1.4]{Ohsawa1981}.
+In pure dimension $n+1$, V\^{\i}j\^{\i}itu proves holomorphic convexity
+if $X$ admits a continuous psh exhaustion, every connected component
+of $X_{\rm sing}$ is compact, and global holomorphic functions have
+rank $n$ at every regular point outside a compact set
+\cite[Theorem~1.1]{VijituForum2022}.
 
-Ohsawa proved that a connected noncompact weakly $1$-complete
-smooth surface is holomorphically convex if and only if it has
-a nonconstant holomorphic function
-\cite[Proposition~1.4, p.~156]{Ohsawa1981}.
-V\^{\i}j\^{\i}itu extended the surface result to arbitrary psh
-exhaustions \cite[Theorem~1.1]{Vajaitu2022}, and proved a
-higher-dimensional criterion for continuous psh exhaustions
-under a condition on the common level sets of global holomorphic
-functions \cite[Theorem~1.1]{VijituForum2022}.
 Combining the boundary criterion
 \cite[Corollary~2.5]{VijituForum2022} with relative Remmert
 reduction and the descent and Steinness results in
@@ -278,67 +228,34 @@ using \cite[Theorem~3.1]{VijituForum2022}.
 Its hypotheses also cover spaces excluded by the singular-locus
 and rank assumptions of that result; see
 Remark~\ref{rem:curve-singular-example}.
-For a complement $S\setminus C$ admitting a psh exhaustion,
-a nonconstant holomorphic function has one-dimensional fibers,
-so the theorem gives holomorphic convexity, in particular
-when $C^2>0$.
 
-Throughout this paper, \emph{regularization} means finding a smooth
-psh exhaustion on a space that admits a continuous one. Among smooth
-quasi-projective manifolds, Theorems~\ref{thm:main}
-and~\ref{thm:surface-introduction} place the least possible
-counterexample dimension at three.
+To \emph{regularize} a psh exhaustion means here to construct a smooth
+psh exhaustion on the same space. The given exhaustion in
+Theorem~\ref{thm:surface-introduction} may be discontinuous and may
+take the value $-\infty$.
 
 \subsection{Applications to earlier problems}\label{subsec:applications}
 
 \begin{enumerate}[label=\textbf{(\roman*)},widest=iii,leftmargin=*]
-\item \textbf{Nakano's  question.}
-By Theorem~\ref{thm:main} and taking products $M\times\C^{n-3}$ for $n>3$, the answer to Nakano's question is negative in every dimension at least three.
-Nevertheless, our Theorem~\ref{thm:surface-introduction} gives an affirmative answer for
-normal surfaces with a divisorial compactification in a normal compact
-K\"ahler surface, including normal quasi-projective surfaces.
+\item \textbf{Nakano's question.}
+The answer is affirmative for $n\leq 2$ (see Theorem~\ref{thm:surface-introduction} for surfaces).
+For $n\geq 3$, the threefold $M$ of Theorem~\ref{thm:main} gives the counterexample $M\times\PP^{n-3}$.
 
-\item \textbf{Filip--Tosatti and the bounded-potential questions.}
-Filip and Tosatti asked in \cite[Problem~2.2, p.~2989]{FilipTosatti2018} whether the distinguished nef and big
-line bundle $L$ in Grauert's ruled-surface example is semipositive, which has been proved by
-Zhang via Koike's first
-obstruction class \cite[Theorem~1.2]{Zhang2025}.
-Tosatti henceforth suggested the following question:
+\item \textbf{Tosatti's bounded-potential question.}
+Tosatti asked whether $c_1(L)$ contains a closed positive current
+with bounded local potentials and minimal singularities in Grauert's
+original example or its modification \cite[\S4]{Zhang2025}.
+In both cases, the curvature of the metric that we construct in
+Proposition~\ref{prop:continuous-metric} gives such a current.
 
-For the original or modified Grauert example, does $c_1(L)$ contain a closed positive current with bounded local potentials and minimal singularities
-\cite[\S4]{Zhang2025}?
-
-Proposition~\ref{prop:continuous-metric} and Remark~\ref{rem:minimal}
-answer this affirmatively for both examples. The metric has locally
-Lipschitz weights and is smooth with strictly positive curvature on
-$S\setminus Y$. Its curvature has bounded local potentials and minimal
-singularities. In the notation of \eqref{eq:main-line}, the original
-and modified examples have $(Y^2,L^2)=(-1,1),(-2,2)$ respectively.
-
-\item \textbf{Koike's first obstruction at \boldmath$C^1$ regularity.}
-Koike extended in \cite{Koike2021} Ueda's obstruction theory to line bundles. His
-Theorem~1.4 excludes smooth semipositivity when the first obstruction
-class is nonzero, and his Example~4.1 applies this to the modified Grauert
-example.
-For the Grauert triples $(Y,S,L)$ considered here, the nonzero extension class
-$\xi$ in \eqref{eq:extension-intro} gives $u_1(Y,S,L)=-\xi\ne0$ in $H^1(Y,N_{Y/S}^{-1})\simeq H^1(B,F)$.
-Our Proposition~\ref{prop:no-metric} strengthen it to $C^1$ regularity: No neighborhood of $Y$
-carries a $C^1$ Hermitian metric on $L$ with psh weights; the same
-holds for every positive tensor power of $L$.
-
-\item \textbf{Ohsawa--V\^{\i}j\^{\i}itu criterions.}
-As mentioned above Therorem~\ref{thm:fiber-introduction}, Ohsawa's surface criterion also applies to continuous psh
-exhaustions \cite[pp.~155--156]{Ohsawa1981}.
-V\^{\i}j\^{\i}itu established a version for irreducible surfaces
-allowing arbitrary psh exhaustions
-\cite[Theorem~1.1]{Vajaitu2022}.
-His higher-dimensional result assumes a continuous psh
-exhaustion, compact connected components of the singular locus,
-and $\operatorname{rank}_x\OO(X)=\dim X-1$ at smooth points
-outside a compact set \cite[Theorem~1.1]{VijituForum2022}.
-Our Theorem~\ref{thm:fiber-introduction} extends the higher-dimensional
-result to arbitrary psh exhaustions and to maps into Stein
-spaces whose fiber components are compact or Stein.
+\item \textbf{The criteria of Ohsawa and V\^{\i}j\^{\i}itu.}
+Let $X$ be a connected noncompact smooth surface with a continuous psh exhaustion. Ohsawa in \cite{Ohsawa1981} had shown that $X$ is holomorphically convex if and only if $\OO(X)\ne\C$. Later V\^{\i}j\^{\i}itu proved this equivalence for singular surfaces with an arbitrary psh exhaustion \cite[Theorem~1.1]{Vajaitu2022}.
+His higher-dimensional criterion assumes a continuous psh exhaustion
+on a space $X$ of pure dimension $n$, with each connected component
+of $X_{\rm sing}$ compact. It also requires
+$\operatorname{rank}_x\OO(X)=n-1$ at every smooth point outside a
+compact set \cite[Theorem~1.1]{VijituForum2022}.
+Theorem~\ref{thm:fiber-introduction} generalizes those results.
 
 \item \textbf{Ohsawa's seminegative converse.}
 Ohsawa in \cite[\S6]{Ohsawa2021} observed that the total space of a seminegative
@@ -359,16 +276,15 @@ For a holomorphic vector bundle $E\to X$ over a compact
 complex manifold,
 Corollary~\ref{cor:vector-bundle-criterion} shows that
 $\Tot(E^*)$ admits a psh exhaustion of class $C^r$ or
-local H\"older iff $\OO_{\mathbf{P}(E)}(1)$ admits
+local H\"older iff $\OO_{\PP(E^*)}(1)$ admits
 a semipositive Hermitian metric of the same class.
 For arbitrary psh exhaustions, the corresponding condition
 is the existence of locally bounded psh metric weights
-on $\OO_{\mathbf{P}(E)}(1)$
+on $\OO_{\PP(E^*)}(1)$
 (Corollary~\ref{cor:vector-bundle-bounded-weights}).
 \end{enumerate}
-
-\subsection*{Acknowledgement and AI-disclosure}
-Our research is based on innumerous dialogues and testings on LLMs including ChatGPT-6-Astra. We appreciate Prof. Xiangyu Zhou and members in Zhou's seminar for useful discussions.
+\subsection*{Acknowledgement}
+We appreciate Prof. Xiangyu Zhou and members in Zhou's seminar for useful discussions.
 
 \section{Distinguished line bundles on Grauert's ruled surface}\label{sec:metrics}
 
@@ -388,7 +304,7 @@ Set
  S=\PP(E),\qquad \pi:S\to B,\qquad
  Y=\PP(F),\qquad \boxed{L=\OO_S(Y)\otimes\pi^*F}.
 \end{equation}
-We identify the section $Y$ with $B$ via $\pi$. By GAGA, $E$ is
+We identify the section $Y$ with $B$ via $\pi$. Then $E$ is
 algebraic and $S$ is a smooth projective surface. The choice $F=K_B$
 works for every $g\ge2$, since Serre duality gives
 \[
@@ -1707,7 +1623,7 @@ a nonconstant real analytic function cannot vanish on
 an interval.
 \end{remark}
 
-\begin{corollary}[General psh exhaustions of vector bundles]
+\begin{corollary}
 \label{cor:vector-bundle-bounded-weights}
 With $E$, $P$, and $H$ as in
 Corollary~\ref{cor:vector-bundle-criterion}, the total space
@@ -2048,1403 +1964,594 @@ Lipschitz psh exhaustion and admits no $C^1$ psh exhaustion,
 as required.
 \end{proof}
 
-\section{Surface regularization and boundary criteria}\label{sec:surfaces}
-Consider $X=S\setminus\supp D$, where
-$S$ is a smooth compact connected complex surface and $D\ne0$ is
-effective. We identify reduced divisors with their supports.
-A \emph{divergent psh collar} along a boundary component $E$ is a
-psh function on $U\setminus E$, for a neighborhood $U$ of $E$,
-tending uniformly to $+\infty$ on approach to $E$.
-We prove regularization by constructing smooth collars and extending
-them to an exhaustion of $X$, and then pass to
-normal compact K\"ahler surfaces by resolution.
+\section{Regularization on normal surfaces}\label{sec:surfaces}
+We first construct a smooth psh exhaustion on a smooth surface. We then
+show how to choose one on a resolution so that it descends to the
+normal surface.
 
-\subsection{Boundary criteria}\label{sec:surface-pair-reduction}
+\subsection{Regularization on a smooth surface}
+\label{subsec:intrinsic-surfaces}
 
-The following lemma about boundary is needed for regularization. We utilize the intersection matrix of a connected boundary component to separate three cases:
-Negative definiteness obstructs an exhaustion, a positive eigenvalue
-gives a strictly psh collar, and a zero largest eigenvalue gives a
-divisor of square zero.
-
-\begin{lemma}\label{lem:surface-boundary-tools}
-$X, S, D$ as per notations above,
-\begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.5em]
-\item\label{item:negative-boundary}
-If a connected component of $\supp D$ has negative definite
-intersection matrix, then $X$ has no continuous psh exhaustion.
-\item\label{item:collar-gluing}
-Smooth divergent psh collars at all connected boundary components
-induce a smooth psh exhaustion of $X$.
-\item\label{item:matrix-alternatives}
-For a connected reduced divisor $E=\bigcup E_j$ with simple normal
-crossings (SNC), let $\lambda$
-be the largest eigenvalue of $I=(E_j\cdot E_k)$. If $\lambda>0$,
-then $E$ has a smooth strictly psh divergent collar. If $\lambda=0$,
-then $I\le0$, $\dim\ker I=1$, and
-\begin{equation}\label{eq:surface-null-boundary}
- \exists~A=\sum_j a_jE_j,\qquad a_j\in\mathbb Z_{>0},\qquad
- A\cdot E_j=A^2=0.
-\end{equation}
-If moreover $S$ is projective, then $A$ is nef.
-\end{enumerate}
-\end{lemma}
-\begin{proof}
-For \textup{(i)}, let $E$ be a connected component of $\supp D$
-with negative definite intersection matrix. By Grauert's
-contraction theorem
-\cite[\S4, subsection~8(e)]{Grauert1962}, there are a neighborhood
-$W$ of $E$, a normal complex surface $Z$, a point $z_0\in Z$,
-and a proper surjective holomorphic map
-\[
- \sigma:W\longrightarrow Z
-\]
-such that
-\[
- W\cap\supp D=E,\qquad \sigma^{-1}(z_0)=E,
-\]
-and
-\[
- \sigma|_{W\setminus E}:
- W\setminus E\xrightarrow{\sim}Z\setminus\{z_0\}
-\]
-is a biholomorphism.
-
-Suppose that $\rho$ is a continuous psh exhaustion of $X$.
-Then
-\[
- u=\rho\circ
- \bigl(\sigma|_{W\setminus E}\bigr)^{-1}
-\]
-is continuous and psh on $Z\setminus\{z_0\}$, and
-\[
- u(y)\longrightarrow+\infty\qquad\text{as }y\longrightarrow z_0.
-\]
-Indeed, a sequence $y_\nu\to z_0$ on which $u$ is bounded above
-would lift, by properness of $\sigma$, to a sequence accumulating
-on $E$. This contradicts compactness in $X$ of the corresponding
-sublevel set of $\rho$.
-
-Choose a neighborhood $V$ of $z_0$ and a finite surjective
-holomorphic projection
-\[
- \pi:V\longrightarrow\Delta^2,\qquad
- \pi^{-1}(0)=\{z_0\}.
-\]
-For $\zeta\in\Delta^2\setminus\{0\}$, define
-\[
- v(\zeta)=\max_{y\in\pi^{-1}(\zeta)}u(y).
-\]
-The map $\pi$ is proper and open, so $v$ is continuous on
-$\Delta^2\setminus\{0\}$: properness gives upper
-semicontinuity, while openness gives lower semicontinuity.
-Here openness follows from the open mapping theorem for finite
-holomorphic maps from a pure two-dimensional complex space to
-a complex manifold of the same dimension.
-
-Away from the analytic branch locus of $\pi$, the function $v$
-is locally a finite maximum of psh functions, and is therefore
-psh. At branch values different from $0$, continuity gives local
-boundedness above. The removable-singularity theorem for psh
-functions across analytic subsets then gives a psh extension,
-which agrees with $v$ by continuity. Thus $v$ is psh on
-$\Delta^2\setminus\{0\}$.
-
-Fix $0<r<1$ and put
-\[
- M_r=
- \max_{\{|\zeta_1|\le r,\ |\zeta_2|=r\}}v
- <+\infty.
-\]
-For each $a$ with $0<|a|<r$, the function
-$\zeta_2\mapsto v(a,\zeta_2)$ is subharmonic on the unit disc.
-The maximum principle therefore gives
-\[
- v(a,\zeta_2)\le M_r\qquad (|\zeta_2|<r).
-\]
-By continuity, the same bound holds when $\zeta_1=0$ and
-$0<|\zeta_2|<r$. Writing
-$\Delta_r=\{\zeta\in\C:|\zeta|<r\}$, we obtain
-\[
- u(y)\le v(\pi(y))\le M_r
- \qquad
- \bigl(y\in\pi^{-1}(\Delta_r^2)\setminus\{z_0\}\bigr).
-\]
-Since $\pi^{-1}(\Delta_r^2)$ is a neighborhood of $z_0$,
-this contradicts the divergence of $u$ at $z_0$ and proves
-\textup{(i)}.
-
-For \textup{(ii)}, let $E_1,\ldots,E_m$ be the connected
-components of $\supp D$. For each $j$, let $\Phi_j$ be a smooth
-divergent psh collar on $U_j\setminus E_j$, where $U_j$ is a
-neighborhood of $E_j$. Choose open neighborhoods $W_j$ of $E_j$
-with pairwise disjoint closures such that
-\[
- \overline{W_j}\subset U_j,\qquad W_j\cap\supp D=E_j.
-\]
-Then $\partial W_j$ is a compact subset of $U_j\setminus E_j$.
-Choose
-\[
- T_j>\max_{\partial W_j}\Phi_j
-\]
-and a smooth convex nondecreasing function
-$\chi_j:\R\to[0,+\infty)$ such that $\chi_j=0$ on
-$(-\infty,T_j]$ and $\chi_j(t)\to+\infty$ as $t\to+\infty$.
-Define a function on $X$ by
-\[
- \rho_j(x)=
- \begin{cases}
-  \chi_j(\Phi_j(x)),&x\in W_j\setminus E_j,\\
-  0,&x\in X\setminus W_j.
- \end{cases}
-\]
-By compactness of $\partial W_j$ and continuity of $\Phi_j$,
-the inequality $\Phi_j<T_j$ holds on a neighborhood of
-$\partial W_j$. Thus the two formulas agree there, and $\rho_j$
-is smooth on $X$. On $W_j\setminus E_j$,
-\[
- \Levi_{\rho_j}(\xi)
- =\chi_j'(\Phi_j)\Levi_{\Phi_j}(\xi)
-  +\chi_j''(\Phi_j)|\partial\Phi_j(\xi)|^2\ge0.
-\]
-Since $\rho_j$ vanishes near $\partial W_j$ and outside $W_j$,
-it is psh on all of $X$.
-
-The finite sum
-\[
- \rho=\sum_{j=1}^m\rho_j
-\]
-is therefore a smooth nonnegative psh function on $X$.
-To prove that it is an exhaustion, fix $c\in\R$.
-The uniform divergence of $\Phi_j$ along $E_j$, together with
-$\chi_j(t)\to+\infty$, gives a neighborhood
-$V_{j,c}\subset W_j$ of $E_j$ such that
-$\rho_j>c$ on $V_{j,c}\setminus E_j$.
-Since all summands are nonnegative,
-\[
- \{\rho\le c\}
- \subset S\setminus\bigcup_{j=1}^m V_{j,c}.
-\]
-The right-hand side is a compact subset of $X$.
-The sublevel is closed in $X$ by continuity, and hence is compact.
-This proves \textup{(ii)}.
-
-For \textup{(iii)}, write $E=\bigcup_{j=1}^n E_j$ and
-$I=(E_j\cdot E_k)_{j,k=1}^n$. Write $I=(I_{jk})_{1\le j,k\le n}$, where
-$I_{jk}=E_j\cdot E_k$. For $j\ne k$, the SNC assumption
-implies that $E_j$ and $E_k$ meet transversely, with local
-intersection multiplicity one at each intersection point.
-Consequently,
-\[
-  I_{jk}=\#(E_j\cap E_k)\ge0,
-  \qquad
-  I_{jk}>0 \Longleftrightarrow E_j\cap E_k\ne\varnothing.
-\]
-Consider the graph with vertices $1,\ldots,n$, in which
-distinct vertices $j$ and $k$ are joined precisely when
-$I_{jk}>0$. This graph is connected. Indeed, otherwise
-there would be a partition
-\[
-  \{1,\ldots,n\}=J\sqcup K
-\]
-into nonempty sets with $E_j\cap E_k=\varnothing$ whenever
-$j\in J$ and $k\in K$. The sets
-$\bigcup_{j\in J}E_j$ and $\bigcup_{k\in K}E_k$ would then
-be disjoint nonempty closed subsets whose union is $E$,
-contrary to the connectedness of $E$.
-
-Choose
-\[
-  c>\max\{0,-I_{11},\ldots,-I_{nn}\},
-  \qquad B:=I+c\,\mathrm{Id}_n.
-\]
-Then $B$ is entrywise nonnegative and $B_{jj}>0$ for every
-$j$. To verify irreducibility, let $j\ne k$ and choose a
-path
-\[
-  j=j_0,j_1,\ldots,j_\ell=k
-\]
-in the graph. Since every entry of $B$ is nonnegative,
-matrix multiplication gives
-\[
-  (B^\ell)_{jk}
-  \ge B_{j_0j_1}B_{j_1j_2}\cdots B_{j_{\ell-1}j_\ell}
-  >0.
-\]
-For $j=k$, we already have $B_{jj}>0$. Thus, for every
-pair $j,k$, some positive power of $B$ has a strictly
-positive $(j,k)$-entry. This is the irreducibility
-criterion for a nonnegative matrix.
-
-Let $r$ be the spectral radius of $B$. By the
-Perron--Frobenius theorem, $r$ is an algebraically simple
-eigenvalue of $B$, and there exists
-$v=(v_1,\ldots,v_n)^T$ such that
-\[
-  v_j>0\quad(1\le j\le n),
-  \qquad Bv=rv.
-\]
-Hence
-\[
-  Iv=(r-c)v.
-\]
-Since $I$ is real symmetric, all its eigenvalues are real.
-If $\mu$ is any eigenvalue of $I$, then $\mu+c$ is an
-eigenvalue of $B$, so
-\[
-  \mu+c\le|\mu+c|\le r.
-\]
-Therefore $\mu\le r-c$, proving that the largest eigenvalue
-of $I$ is
-\[
-  \lambda=r-c.
-\]
-Adding a scalar multiple of the identity preserves
-eigenvalue multiplicities. Thus $\lambda$ is simple,
-and the vector $v$ above is a strictly positive
-eigenvector satisfying $Iv=\lambda v$.
-
-Suppose first that $\lambda>0$. Let $v=(v_1,\ldots,v_n)^T$
-be the positive eigenvector chosen above, so that
-\[
-  v_j>0,\qquad (Iv)_j=\lambda v_j>0
-  \quad (1\le j\le n).
-\]
-Set
-\[
-  \eta:=\min_{1\le j\le n}v_j>0,
-  \qquad
-  C:=\max_{1\le j\le n}\sum_{k=1}^n |I_{jk}|.
-\]
-Since $\lambda>0$ is an eigenvalue of $I$, we have $C>0$.
-Choose
-\[
-  0<\varepsilon<
-  \min\left\{\frac{\eta}{2},
-             \frac{\lambda\eta}{2C}\right\}.
-\]
-By the density of $\mathbb{Q}^n$ in $\mathbb{R}^n$, there
-exists $w=(w_1,\ldots,w_n)^T\in\mathbb{Q}^n$ such that
-\[
-  |w_k-v_k|<\varepsilon
-  \quad (1\le k\le n).
-\]
-Then
-\[
-  w_j\ge v_j-|w_j-v_j|
-      >\eta-\varepsilon>\frac{\eta}{2}>0.
-\]
-Moreover, for every $j$,
-\[
-  \begin{aligned}
-    (Iw)_j
-      &=\lambda v_j+\sum_{k=1}^n I_{jk}(w_k-v_k)\\
-      &\ge \lambda v_j
-          -\sum_{k=1}^n |I_{jk}|\,|w_k-v_k|\\
-      &\ge \lambda\eta-C\varepsilon
-       >\frac{\lambda\eta}{2}>0.
-  \end{aligned}
-\]
-Choose a positive integer $d$ that clears the denominators
-of all the $w_j$, and set $a_j:=dw_j\in\mathbb{Z}_{>0}$.
-For
-\[
-  A:=\sum_{k=1}^n a_kE_k,
-  \qquad L:=\OO_S(A),
-\]
-the symmetry of the intersection pairing gives
-\[
-  \deg(L|_{E_j})
-    =A\cdot E_j
-    =\sum_{k=1}^n a_k(E_k\cdot E_j)
-    =d(Iw)_j>0
-    \quad (1\le j\le n).
-\]
-By Riemann--Roch on the compact Riemann surface $E_j$,
-some positive tensor power of $L|_{E_j}$ admits a nonzero
-holomorphic section. This section has a nonempty zero divisor,
-since its degree is positive.
-The only positive-dimensional irreducible compact analytic
-subsets of $E$ are its components $E_j$.
-Thus Grauert's positivity criterion
-\cite[\S3, unnumbered lemma on p.~347]{Grauert1962}
-applies to $L|_E$.
-The embedding argument in
-\cite[\S3, proof of Satz~2, pp.~343--345]{Grauert1962}
-then shows that $L|_E$ is ample.
-Consequently, for some integer $m>0$, there is a holomorphic
-closed embedding
-\[
-  \iota:E\hookrightarrow\mathbb{P}^{N},
-  \qquad
-  (L|_E)^{\otimes m}
-  \simeq \iota^*\mathcal{O}_{\mathbb{P}^{N}}(1).
-\]
-Let $h_E$ be the Hermitian metric on $L|_E$ whose $m$-th tensor
-power is the pullback of the Fubini--Study metric.
-
-We construct a smooth metric on $L$ near $E$ that restricts to
-$h_E$. Choose sections $s_0,\ldots,s_N$ defining $\iota$.
-In a local frame $e$ of $L$, write
-$s_\ell=f_\ell e^{\otimes m}$ on $E$ and lift the holomorphic
-functions $f_\ell$ locally to holomorphic functions $F_\ell$
-on $S$. After shrinking the neighborhood, the $F_\ell$ have
-no common zero. The weight
-\[
- \varphi=\frac1m\log\left(\sum_{\ell=0}^N|F_\ell|^2\right),
- \qquad \|e\|^2=e^{-\varphi},
-\]
-defines a smooth local metric restricting to $h_E$.
-Its curvature is positive in the tangent direction at every
-smooth point of $E$.
-
-At a node $p$ of $E$, the Zariski tangent space of $E$ equals
-$T_pS$, since a local equation of $E$ is $zw=0$.
-The closed embedding $\iota$ induces an injective map on
-Zariski tangent spaces. Consequently, the lifted holomorphic
-map $[F_0:\cdots:F_N]$ has injective differential at $p$.
-Its pullback of the Fubini--Study form, and hence the curvature
-of the displayed metric, is positive definite at $p$ and on
-a sufficiently small neighborhood of $p$.
-
-Choose such neighborhoods of the finitely many nodes to be
-pairwise disjoint. Patch the local metrics by taking a
-partition of unity of their logarithmic ratios relative to
-a fixed smooth reference metric $h_{\mathrm{ref}}$ on $L$.
-More explicitly, if the local metrics are
-$h_\alpha=e^{-\psi_\alpha}h_{\mathrm{ref}}$, set
-\[
- h_0=
- e^{-\sum_\alpha\theta_\alpha\psi_\alpha}
- h_{\mathrm{ref}},
-\]
-where $\{\theta_\alpha\}$ is a subordinate smooth partition
-of unity on a neighborhood of $E$. Choose this partition so
-that the selected metric at each node is retained unchanged
-on a smaller node neighborhood. All local metrics restrict
-to $h_E$, so $h_0|_E=h_E$. Therefore $\Theta_{h_0}(L)$ is
-positive in the tangent direction along the smooth locus of
-$E$, and is positive definite on the chosen smaller node
-neighborhoods.
-
-We next correct the normal curvature away from the nodes.
-Choose a smooth Hermitian metric $k$ on $\OO_S(E)$, let $s_E$
-be the canonical section of $\OO_S(E)$, and put
-\[
- \eta=\|s_E\|_k^2.
-\]
-At a smooth point of $E$, choose coordinates $(z,w)$ with
-$E=\{w=0\}$ and write $\eta=|w|^2e^{-\gamma}$. Then
-\[
- \partial\barp\eta|_E
- =e^{-\gamma}|_E\,dw\wedge d\bar w.
-\]
-Thus $\ddc\eta$ is semipositive along the smooth locus of $E$,
-vanishes on its tangent directions, and is strictly positive
-in the normal direction. At a node, the corresponding local
-expression is $\eta=|zw|^2e^{-\gamma}$, so $\ddc\eta=0$
-at the node. In particular, $\ddc\eta$ is semipositive at
-every point of $E$.
-
-Let $K$ be the compact subset of $E$ outside the smaller node
-neighborhoods. In tangent and normal coordinates along $K$,
-the Levi matrices of a local weight of $h_0$ and of $\eta$
-have the respective forms
-\[
- H_0=
- \begin{pmatrix}\alpha&\beta\\\bar\beta&\delta\end{pmatrix},
- \qquad
- H_\eta=
- \begin{pmatrix}0&0\\0&\kappa\end{pmatrix},
- \qquad \alpha>0,\quad\kappa>0.
-\]
-Using finitely many relatively compact coordinate charts
-covering $K$, the positive entries $\alpha,\kappa$ have
-uniform positive lower bounds, while $\beta,\delta$ are
-bounded. Hence a single constant $C>0$ makes
-\[
- \alpha(\delta+C\kappa)>|\beta|^2
-\]
-throughout $K$. The metric
-\[
- h=e^{-C\eta}h_0
-\]
-therefore has positive curvature on $K$.
-At the remaining points of $E$, the curvature of $h_0$ is
-already positive definite, and adding $C\ddc\eta$ preserves
-positivity there. Thus $\Theta_h(L)>0$ at every point of $E$.
-For this fixed $C$, continuity gives a neighborhood $U$ of
-$E$ on which $\Theta_h(L)>0$.
-
-Let $s_A$ be the canonical section of $L=\OO_S(A)$.
-On $U\setminus E$, define
-\[
- \Phi=-\log\|s_A\|_h^2.
-\]
-This function is smooth and satisfies
-\[
- \ddc\Phi=\Theta_h(L)>0.
-\]
-Since all $a_j$ are positive, $s_A$ vanishes precisely on $E$.
-The smoothness of $h$ and compactness of $E$ imply that
-$\|s_A\|_h^2\to0$ uniformly as one approaches $E$.
-Hence $\Phi\to+\infty$ uniformly along $E$, proving the
-assertion for $\lambda>0$.
-
-Suppose now that $\lambda=0$. Since $I$ is real symmetric
-and $\lambda$ is its largest eigenvalue, all eigenvalues
-of $I$ are nonpositive. The spectral theorem therefore gives
-\[
-  x^T I x\le0
-  \qquad\text{for every }x\in\mathbb{R}^n,
-\]
-so $I$ is negative semidefinite.
-
-By the preceding Perron--Frobenius argument, the eigenvalue
-$\lambda=0$ is simple and admits an eigenvector
-$v=(v_1,\ldots,v_n)^T$ with $v_j>0$ for every $j$.
-Consequently,
-\[
-  \dim_{\mathbb{R}}\ker I=1,
-  \qquad
-  \ker I=\mathbb{R}v,
-  \qquad
-  \operatorname{rank}_{\mathbb{R}}I=n-1.
-\]
-
-We next show that this kernel contains a vector with
-strictly positive integer entries. Every entry of $I$
-is an integer. Since the rank of a matrix is the largest
-order of a nonzero minor, its rank is unchanged when
-computed over $\mathbb{Q}$ instead of $\mathbb{R}$.
-Thus
-\[
-  \operatorname{rank}_{\mathbb{Q}}I=n-1.
-\]
-Gaussian elimination over $\mathbb{Q}$ therefore produces
-a nonzero vector $w\in\mathbb{Q}^n$ satisfying $Iw=0$.
-Because $\ker I=\mathbb{R}v$, we have
-\[
-  w=t v
-  \qquad\text{for some }t\in\mathbb{R}\setminus\{0\}.
-\]
-Replacing $w$ by $-w$ if necessary, we may assume $t>0$.
-It follows that every coordinate of $w$ is strictly positive.
-
-Choose a positive integer $d$ clearing all denominators
-of the coordinates of $w$, and put
-\[
-  a:=dw=(a_1,\ldots,a_n)^T\in\mathbb{Z}_{>0}^n.
-\]
-Linearity gives $Ia=dIw=0$. Hence the effective divisor
-\[
-  A:=\sum_{j=1}^n a_jE_j
-\]
-has support exactly $E$ and satisfies
-\[
-  A\cdot E_j
-    =\sum_{k=1}^n a_k(E_k\cdot E_j)
-    =(Ia)_j=0
-  \qquad(1\le j\le n).
-\]
-By bilinearity of the intersection pairing,
-\[
-  A^2
-    =A\cdot\left(\sum_{j=1}^n a_jE_j\right)
-    =\sum_{j=1}^n a_j(A\cdot E_j)
-    =0.
-\]
-
-Finally, suppose that $S$ is projective. Let $C\subset S$
-be any irreducible curve. If $C=E_j$ for some $j$, then
-$A\cdot C=0$. Otherwise, $C$ is distinct from every $E_j$,
-so positivity of local intersection multiplicities gives
-$E_j\cdot C\ge0$ for every $j$. Therefore
-\[
-  A\cdot C=\sum_{j=1}^n a_j(E_j\cdot C)\ge0.
-\]
-Thus $A$ has nonnegative intersection with every
-irreducible curve on $S$, and hence $A$ is nef.
-\end{proof}
-
-\begin{remark}[Holomorphic convexity of surfaces]
-\label{prop:surface-nonconstant-function}
-Let $X$ be a connected noncompact smooth complex surface
-admitting a continuous psh exhaustion. If $\OO(X)\ne\C$,
-then $X$ is holomorphically convex.
-
-The holomorphic-convexity assertion follows already from
-the argument of \cite[Proposition~1.4, p.~156]{Ohsawa1981},
-which also applies when the psh exhaustion is only continuous.
-The fiber dichotomy used there requires only continuity,
-as Ohsawa explicitly observes after the proof of Theorem~1.1
-on pp.~155--156. In the remaining argument, one applies
-Richberg regularization to continuous strictly psh functions
-on compact sublevel shells and then takes regular values
-of the resulting smooth functions to obtain the required
-strongly pseudoconvex boundaries. Thus differentiability
-of the original exhaustion is not needed.
-Alternatively, we may apply \cite[Theorem~1.1]{Vajaitu2022}
-directly, since it allows a general psh exhaustion without
-additional regularity assumptions.
-\end{remark}
-
-\begin{remark}[Holomorphic convexity and weak completeness]
-\label{rem:holomorphic-convexity-weak-completeness}
-Every finite-dimensional holomorphically convex reduced complex
-space $X$, assumed Hausdorff and countable at infinity, is weakly
-$1$-complete.
-Here smoothness on a complex space is understood through local
-ambient embeddings.
-
-Let $r:X\to Y$ be the Remmert reduction. Then $Y$ is Stein
-and $r$ is proper. By \cite[Theorem~5]{Narasimhan1960}, there
-is a proper holomorphic map $F=(F_1,\ldots,F_N):Y\to\C^N$.
-The function
-\[
-  \rho=\|F\circ r\|^2=\sum_{j=1}^N|F_j\circ r|^2
-\]
-is smooth and psh, and is an exhaustion because $F\circ r$
-is proper.
-\end{remark}
-
-\Needspace{9\baselineskip}
-\begin{remark}[Line bundles over compact curves]
-\label{cor:curve-total-space}
-Let $A$ be a holomorphic line bundle over a compact
-connected Riemann surface $B$. The following conditions are equivalent:
-\begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.5em]
-\item $\Tot(A^{-1})$ admits a continuous psh exhaustion;
-\item $\deg A\ge0$;
-\item $\Tot(A^{-1})$ admits a smooth psh exhaustion.
-\end{enumerate}
-
-For \textup{(i)}$\Rightarrow$\textup{(ii)},
-Theorem~\ref{cor:criterion} gives a continuous semipositive
-Hermitian metric on $A$. Its curvature is a positive current
-representing $c_1(A)$, so its total mass is $\deg A\ge0$.
-
-Conversely, suppose that $d:=\deg A\ge0$. Choose a smooth
-positive $(1,1)$-form $\omega$ on $B$ with
-$\int_B\omega=1$, and a smooth Hermitian metric $h_0$ on $A$,
-with curvature $\theta_0$. Since $\int_B\theta_0=d$,
-\[
-  \int_B(d\omega-\theta_0)=0.
-\]
-The solvability criterion for the Poisson equation on the
-compact connected Riemann surface $B$ gives a smooth
-real-valued function $f$ satisfying
-\[
-  \ddc f=d\omega-\theta_0.
-\]
-Thus the metric $h:=e^{-f}h_0$ has curvature
-\[
-  \Theta_h(A)=\theta_0+\ddc f=d\omega\ge0.
-\]
-By Lemma~\ref{lem:norm}, the function
-\[
-  \rho(v):=\|v\|_{h^{-1}}^2,
-  \qquad v\in\Tot(A^{-1}),
-\]
-is a smooth psh exhaustion. This proves
-\textup{(ii)}$\Rightarrow$\textup{(iii)}, while
-\textup{(iii)}$\Rightarrow$\textup{(i)} is immediate.
-\end{remark}
-
-We also record how the existence of these exhaustions
-behaves under modifications of the pair $(S,D)$.
-Let $\pi:\widetilde S\to S$ be an embedded resolution of
-the boundary, obtained by finitely many point blowups whose
-centers lie over $\supp D$, and put
-\[
-  \widetilde D:=(\pi^*D)_{\mathrm{red}}.
-\]
-Thus $\widetilde D$ is an SNC divisor and
-$\supp\widetilde D=\pi^{-1}(\supp D)$; in particular,
-it includes every exceptional curve of $\pi$.
-Each blowup is biholomorphic away from its center, so
-$\pi$ restricts to a biholomorphism
-\[
-  \widetilde S\setminus\supp\widetilde D
-  \xrightarrow{\ \simeq\ }S\setminus\supp D=X.
-\]
-This identifies continuous, respectively smooth, psh
-exhaustions on the two complements. Hence, for the question
-of existence of such exhaustions, we may resolve the
-boundary and assume that it is SNC.
-
-For a one-point blowup, let $b:S'\to S$ be the blowup of
-a point $x\in X$, and let $D'$ be the strict transform
-of $D$. Since $x\notin\supp D$, we have
-\[
-  \supp D'=b^{-1}(\supp D),
-  \qquad
-  X':=S'\setminus\supp D'=b^{-1}(X).
-\]
-Thus the exceptional curve $F:=b^{-1}(x)\simeq\PP^1$
-remains in $X'$, and the restriction $b|_{X'}:X'\to X$
-is proper and surjective, with
-\[
-  b:X'\setminus F\xrightarrow{\ \simeq\ }X\setminus\{x\}.
-\]
-Proposition~\ref{prop:compact-modification}, applied with
-$K=\{x\}$ and $r=0$ or $r=\infty$, shows that $X'$
-admits a continuous, respectively smooth, psh exhaustion
-if and only if $X$ does. Iterating gives the same conclusion
-for any finite sequence of one-point blowups.
-
-\subsection{Current averaging and regularization}
-\label{subsec:divisor-regularization}
-
-We first prove the smooth case. Its normal and quasi-projective
-consequences in Corollaries~\ref{cor:normal-divisor-regularization}
-and~\ref{cor:quasiprojective-regularization} together prove
-Theorem~\ref{thm:surface-introduction}.
-
-\begin{theorem}\label{thm:divisor-regularization}
-Let $S$ be a smooth compact connected K\"ahler surface and
-$D=\sum_jD_j\ne0$ a reduced divisor.
-Suppose $X=S\setminus D$ admits a continuous psh exhaustion.
-Then $X$ admits a smooth psh exhaustion.
-If $X$ is not a modification of a Stein space, there is a divisor
-\[
- A=\sum_j a_jD_j,\qquad a_j\in\mathbb Z_{>0},\qquad
- A\cdot D_j=A^2=0,
-\]
-such that $\OO_S(A)$ has a smooth Hermitian metric with zero
-curvature near $D$. The canonical section of $A$ induces a
-pluriharmonic divergent collar along $D$.
+\begin{theorem}\label{thm:smooth-surface-general}
+Let $X$ be a connected smooth complex surface. If $X$ admits a psh
+exhaustion, then it admits a smooth psh exhaustion.
 \end{theorem}
 
-We now use the boundary criteria to prove the theorem and therewithal regularization for complements of divisors in compact Kähler surfaces.
-
-\begin{lemma}\label{lem:level-averaging}
-Let $(S,\omega)$ be a compact K\"ahler surface and $X\subset S$
-a connected noncompact open set with a continuous psh exhaustion
-$\rho$. If $X$ is not a modification of a Stein space, there is
-a positive $(1,1)$-current $T$ on $S$ such that
-\begin{equation}\label{eq:averaged-current-properties}
- \ddc T=0,\qquad \int_S T\wedge\omega=1,\qquad
- \supp T\Subset X,\qquad \nu(T,x)=0\quad(x\in S).
+Fix a smooth Hermitian form $\omega$ on $X$, and write
+$\mathcal L_\omega u=\Lambda_\omega\ddc u$ for the trace of $\ddc u$
+and $dV=\omega^2/2$ for the volume form. For a real $(1,1)$-form $B$
+on a surface,
+\begin{equation}\label{eq:surface-primitive-square}
+ \Lambda_\omega B=0 \quad\Longrightarrow\quad
+ B\wedge B=-|B|_\omega^2\,dV .
 \end{equation}
-Here $\nu(T,x)$ denotes the Lelong number of $T$ at $x$.
+Indeed, if the trace vanishes, the eigenvalues of $B$ in a unitary
+frame are $\lambda,-\lambda$, and both sides equal $-2\lambda^2dV$.
+
+\begin{lemma}\label{lem:surface-annuli}
+Let $X$ be a connected noncompact smooth complex surface. Suppose that
+every compact subset of $X$ is contained in a connected domain
+$W\Subset X$ with smooth boundary. Assume that each component of
+$\partial W$ has a pluriharmonic defining function on a two-sided
+neighborhood. Then $X$ admits a smooth psh exhaustion. If, for a fixed
+closed set $E\subset X$, one can always choose $\partial W$ disjoint
+from $E$, the exhaustion can be chosen pluriharmonic near $E$.
 \end{lemma}
+
 \begin{proof}
-Let $\mathcal E^0(X)$ denote the family of continuous real-valued
-psh exhaustions of $X$. For $u\in\mathcal E^0(X)$, the strictly psh locus of $u$ is given by
+Each component of $X\setminus\overline W$ meets the exterior collar of
+a component of $\partial W$. There are therefore only finitely many.
+Adjoin the relatively compact ones to $\overline W$ and take the
+interior. The resulting domain is relatively compact and connected,
+and its boundary consists of components of $\partial W$. Applying
+this construction successively to a compact exhaustion of $X$, each
+time including the closure of the preceding domain, gives
 \[
- \operatorname{Str}(u)
- :=
- \{x\in X:\ddc u\ge c\omega
-   \text{ on some neighborhood of }x
-   \text{ for some }c>0\},
+ U_n\Subset U_{n+1},\qquad \bigcup_n U_n=X .
 \]
-where the inequality is understood in the sense of currents.
-Then the locus where every continuous psh exhaustion fails to be strictly psh is given by
-\[
- \Sigma_X^0
- :=
- \bigcap_{u\in\mathcal E^0(X)}
- \bigl(X\setminus\operatorname{Str}(u)\bigr).
-\]
-\cite[Lemma~2.1]{MongodiSlodkowski2020} states that if $\rho(\Sigma_X^0)$ contains no half-line $(t,\infty)$, then $X$ must be a modification of a Stein space. Therefore, here we can choose $t_0\in\R$ such that
-\begin{equation}\label{eq:kernel-halfline}
- (t_0,\infty)\subset\rho(\Sigma_X^0).
-\end{equation}
-For $t>t_0$, no smooth strictly psh function exists
-near $K_t=\{\rho=t\}$. Indeed, if $v$ were such a function,
-then there is a $\delta>0$ such that $v$ is strictly psh on the compact shell
-$\{t-\delta\le\rho\le t+\delta\}$.
-After scaling and adding a constant, we may assume $0<v<1$. For
-$0<\eta<1$, $0<\varepsilon<\eta\delta/2$, set
-$g(s)=s+\eta|s-t|$. The function
-\[
- \psi=
- \begin{cases}
- \max\{g(\rho),\rho+\varepsilon v\},& |\rho-t|<\delta,\\
- g(\rho),& |\rho-t|\ge\delta
- \end{cases}
-\]
-is well defined since near $|\rho-t|=\delta$,
-$g(\rho)-\rho=\eta|\rho-t|>\varepsilon v$. Both entries of the
-maximum are psh, since $g$ is convex and increasing.
-On $K_t$,$\rho+\varepsilon v>g(\rho)$, so
-$\psi=\rho+\varepsilon v$ is strictly psh near $K_t$.
-Finally $\psi\ge g(\rho)$ makes $\psi$ an exhaustion.
-Thus $\psi\in\mathcal E^0(X)$. Since $v$ is smooth and strictly
-psh near the compact set $K_t$, there is $c>0$ such that
-$\ddc v\ge c\omega$ on a neighborhood of $K_t$.
-On a smaller neighborhood, $\psi=\rho+\varepsilon v$, so
-\[
- \ddc\psi
- =\ddc\rho+\varepsilon\ddc v
- \ge\varepsilon c\omega.
-\]
-Hence $K_t\subset\operatorname{Str}(\psi)$, and the definition
-of $\Sigma_X^0$ gives $K_t\cap\Sigma_X^0=\varnothing$.
-This contradicts \eqref{eq:kernel-halfline}, since $t>t_0$.
+Every component of $X\setminus\overline U_n$ has noncompact closure.
 
-Let $\mathcal B_t$ be the Banach space of continuous real
-$(1,1)$-forms on $K_t$, with the uniform norm induced by $\omega$.
-Consider the subspace and open cone
+On a collar of $S_n=\partial U_n$ choose a pluriharmonic defining
+function $r_n$, negative on the inside, with $dr_n\ne0$ on $S_n$. Take these collars disjoint
+and locally finite, with closures disjoint from $E$ when $S_n\cap
+E=\varnothing$ for all $n$. For small $\epsilon_n>0$, moving $S_n$
+to $S_n^\pm=\{r_n=\pm\epsilon_n\}$ gives domains $U_n^\pm$ with
 \[
- V_t=\{\ddc f|_{K_t}:f\in C^\infty(S,\R)\},\qquad
- P_t=\{\eta\in\mathcal B_t:\eta>0\text{ on }K_t\}.
+ U_n^-\Subset U_n\Subset U_n^+\Subset U_{n+1}^-,
+ \qquad \partial U_n^\pm=S_n^\pm .
 \]
-By the above, $V_t\cap P_t=\varnothing$. The cone $P_t$ is nonempty,
-open, and convex; hence we also have
-$\overline{V_t}\cap P_t=\varnothing$.
-By Hahn--Banach separation, there is a nonzero continuous real
-linear functional $\ell_t$ on $\mathcal B_t$ and $a\in\R$
-such that
-\[
- \ell_t(v)\le a\le\ell_t(p)
- \qquad(v\in V_t,\ p\in P_t).
-\]
-Since $V_t$ is a linear subspace, the first inequality
-forces $\ell_t|_{V_t}=0$, so $a\ge0$.
-For fixed $p\in P_t$, applying the second inequality
-to $rp$ and letting $r\downarrow0$ gives $a\le0$.
-Hence $a=0$ and $\ell_t\ge0$ on $P_t$.
+Moving the boundary in a collar gives a diffeomorphism of $X$ carrying
+$U_n$ onto $U_n^\pm$. In particular, every component of
+$X\setminus\overline{U_n^\pm}$ has noncompact closure.
 
-Write $\omega_t=\omega|_{K_t}$. If $\eta\ge0$, then
-$\eta+\delta\omega_t\in P_t$ for every $\delta>0$;
-letting $\delta\downarrow0$ gives $\ell_t(\eta)\ge0$.
-Moreover, $\ell_t(\omega_t)>0$. Indeed, compactness of
-$K_t$ gives, for each $\eta\in\mathcal B_t$, a constant
-$C>0$ such that
+On $A_n=U_{n+1}^+\setminus\overline U_n^-$ let
+$h_n\in C^\infty(\overline A_n)$ solve the Dirichlet problem
 \[
- -C\omega_t\le\eta\le C\omega_t,
+ \mathcal L_\omega h_n=0,\qquad
+ h_n|_{S_n^-}=0,\qquad h_n|_{S_{n+1}^+}=1 .
 \]
-and therewithal $-C\ell_t(\omega_t)\le\ell_t(\eta)\le C\ell_t(\omega_t)$.
-If $\ell_t(\omega_t)=0$, then $\ell_t(\eta)=0$ for every $\eta$, contradicting
-$\ell_t\ne0$.
+The closure of every component of $A_n$ meets both boundary sets.
+Indeed, from $x\in A_n$ a path in $U_{n+1}^+$ to $U_n^-$ first meets
+$S_n^-$. The component of $X\setminus\overline U_n^-$ containing $x$
+has noncompact closure, so a path in it from $x$ to the exterior of
+$\overline U_{n+1}^+$ first meets $S_{n+1}^+$. The strong maximum
+principle now gives $0<h_n<1$ on $A_n$.
 
-For smooth real $(1,1)$-forms $\eta$ on $S$, define
+We show that $h_n$ is pluriharmonic by the boundary calculation in
+\cite[Lemma~1.1]{Weber2025}. Let $\iota:S\hookrightarrow\overline A_n$
+be a boundary component with pluriharmonic defining function $r$.
+Since $h_n$ is constant on $S$, we have $dh_n=b\,dr$ along $S$ for
+some smooth $b$. Thus $\iota^*d^ch_n=b\alpha$ with
+$\alpha=\iota^*d^cr$ and $d\alpha=\iota^*\ddc r=0$. It follows that
+$\iota^*(d^ch_n\wedge\ddc h_n)=b\alpha\wedge d(b\alpha)=0$.
+By \eqref{eq:surface-primitive-square} and Stokes' theorem,
 \[
- \langle T_t,\eta\rangle
- :=
- \frac{\ell_t(\eta|_{K_t})}{\ell_t(\omega_t)},
+ \int_{A_n}|\ddc h_n|_\omega^2\,dV
+ =-\int_{A_n}(\ddc h_n)^2
+ =-\int_{\partial A_n}d^ch_n\wedge\ddc h_n=0 .
 \]
-and extend complex linearly. Continuity in the uniform
-norm makes $T_t$ a current of order zero. It is positive
-and supported on $K_t$, since its value depends only on
-$\eta|_{K_t}$. For every $f\in C^\infty(S,\R)$,
-\[
- \langle\ddc T_t,f\rangle
- =\langle T_t,\ddc f\rangle=0,
-\]
-because $\ddc f|_{K_t}\in V_t$. Therefore, we have
-\begin{equation}\label{eq:level-current}
- T_t\ge0,\qquad \ddc T_t=0,\qquad
- \supp T_t\subset K_t,\qquad
- \int_S T_t\wedge\omega=1.
-\end{equation}
+Hence $\ddc h_n=0$.
 
-Fix $t_0<a<b$ and define
+Set $F_0=0$ on $\overline U_1^+$ and $b_1=-1$. Given $F_{n-1}$
+and $b_n$, put $m_n=\min_{S_{n+1}^-}h_n>0$. Since
+$\min_{S_n^+}h_n>0$, we can choose $a_n>0$ so that
 \[
- t_{n,j}=a+\frac{j-\frac12}{n}(b-a),
- \qquad
- T_n=\frac1n\sum_{j=1}^nT_{t_{n,j}}.
+ a_nm_n/2\ge1,\qquad F_n:=b_n+a_nh_n>F_{n-1}\quad\text{on }S_n^+ .
 \]
-Each $T_n$ is positive, $\ddc$-closed, has mass one, and
-is supported in the compact set
-$K=\rho^{-1}([a,b])\Subset X$.
-Weak compactness of positive currents with bounded mass
-gives a subsequence $T_{n_k}\rightharpoonup T$.
-Positivity and $\ddc$-closedness pass to the limit, as do
-the support condition and the mass normalization. Thus
-\[
- T\ge0,\qquad \ddc T=0,\qquad
- \supp T\subset K,\qquad
- \int_S T\wedge\omega=1.
-\]
+Set $b_{n+1}=b_n+a_nm_n/2$. On $S_1^-$ we have $F_1=-1<F_0$,
+and on $S_{n+1}^-$ we have $F_n\ge b_n+a_nm_n>b_{n+1}=F_{n+1}$.
 
-We show that $T$ has zero Lelong numbers.
-Fix $x\in X$ and choose holomorphic coordinates $z$
-centered at $x$. Write $B_r=\{|z|<r\}$, with
-$B_{2R}\Subset X$, and set $\beta=\ddc|z|^2$.
-Lelong--Jensen monotonicity for positive $\ddc$-closed
-currents \cite[Appendix~B, (B.1)--(B.2)]{DNS22} gives
-\begin{equation}\label{eq:uniform-lelong-bound}
- r^{-2}\int_{B_r}T_t\wedge\beta
- \le R^{-2}\int_{B_R}T_t\wedge\beta
- \le C_R
- \qquad(0<r<R).
-\end{equation}
-Here $C_R$ is independent of $t$: indeed,
-$\beta\le c_R\omega$ on $B_R$ and
-$\int_S T_t\wedge\omega=1$, so we may take
-$C_R=c_R/R^2$.
-
-Put
+On each overlap $U_n^+\setminus\overline U_n^-$ take a smooth
+regularized maximum of $F_{n-1}$ and $F_n$ \cite{BlockiKolodziej2007}.
+Explicitly, replace $|s-t|$ in $(s+t+|s-t|)/2$ by its convolution
+in $s-t$ with a smooth even probability density of small compact
+support. The resulting function is convex, nondecreasing in each
+variable, and at least $\max\{s,t\}$. It equals the maximum when
+$|s-t|$ exceeds the support radius. By the strict inequalities on
+$S_n^\pm$, we may choose the support radius so that the regularized maximum equals
+$F_{n-1}$ near the inner boundary and $F_n$ near the outer boundary. The resulting smooth
+psh function $v$ satisfies
 \[
- m_r=\inf_{B_r}\rho,\qquad M_r=\sup_{B_r}\rho.
+ v\ge b_n\quad\text{on }X\setminus U_n^+,\qquad
+ b_n\ge b_1+n-1\longrightarrow\infty .
 \]
-Since $\supp T_t\subset\{\rho=t\}$, the current $T_t$
-vanishes on $B_r$ whenever $t\notin[m_r,M_r]$.
-The grid points $t_{n,j}$ are spaced by $(b-a)/n$;
-hence the number of potentially contributing terms satisfies
-\[
- N_n(r):=\#\{j:t_{n,j}\in[m_r,M_r]\}
- \le \frac{n(M_r-m_r)}{b-a}+2.
-\]
-Averaging \eqref{eq:uniform-lelong-bound} therefore yields
-\begin{equation}\label{eq:grid-oscillation-bound}
- r^{-2}\int_{B_r}T_n\wedge\beta
- \le \frac{C_RN_n(r)}{n}
- \le C_R\left(\frac{M_r-m_r}{b-a}+\frac2n\right).
-\end{equation}
-
-To pass this estimate to the limit, fix $0<r<R$ and
-$\chi\in C_c^\infty(B_r)$ with $0\le\chi\le1$.
-Weak convergence and \eqref{eq:grid-oscillation-bound} give
-\[
- \begin{aligned}
- \langle T,\chi\beta\rangle
- &=\lim_{k\to\infty}\langle T_{n_k},\chi\beta\rangle\\
- &\le\limsup_{k\to\infty}
- C_Rr^2\left(\frac{M_r-m_r}{b-a}+\frac2{n_k}\right)\\
- &=\frac{C_Rr^2}{b-a}(M_r-m_r).
- \end{aligned}
-\]
-Since $T\wedge\beta$ is a positive measure, taking the
-supremum over such $\chi$ gives
-\begin{equation}\label{eq:limit-oscillation-bound}
- 0\le r^{-2}\int_{B_r}T\wedge\beta
- \le\frac{C_R}{b-a}(M_r-m_r).
-\end{equation}
-Continuity of $\rho$ at $x$ implies
-$M_r-m_r\to0$ as $r\downarrow0$. Thus
-\[
- \lim_{r\downarrow0}
- r^{-2}\int_{B_r}T\wedge\beta=0,
-\]
-which gives $\nu(T,x)=0$ by the local density formula
-for Lelong numbers. This holds for every $x\in X$.
-Finally, $\supp T\subset K\Subset X$ implies that $T$
-vanishes near every point of $S\setminus X$.
-Hence $\nu(T,x)=0$ for all $x\in S$.
+Thus $v$ is an exhaustion. Outside the locally finite union of the
+closed collars it agrees locally with one of the pluriharmonic functions
+$F_n$. When their closures miss $E$, this complement is an open
+neighborhood of $E$.
 \end{proof}
 
-\begin{lemma}\label{lem:surface-current-inequality}
-For a positive $\ddc$-closed $(1,1)$-current $T$ on a compact
-K\"ahler surface with all Lelong numbers zero, there is a class
-$\alpha_T\in H^{1,1}(S,\R)$ satisfying
-\begin{equation}\label{eq:current-class-pairing}
- \alpha_T\cdot[\eta]=\int_S T\wedge\eta
- \qquad(d\eta=0),
-\end{equation}
-for every smooth real $(1,1)$-form $\eta$. Moreover,
-\begin{equation}\label{eq:DNS-inequality}
- \alpha_T^2\ge0,\qquad dT\ne0\ \Longrightarrow\ \alpha_T^2>0.
-\end{equation}
-If $dT=0$, then $\alpha_T=[T]$.
+\begin{proof}[Proof of Theorem~\ref{thm:smooth-surface-general}]
+If $X$ is compact, a constant suffices. Otherwise let $\rho$ be a psh
+exhaustion of $X$. Replacing it by $\max\{\rho,0\}$, we may assume
+that $\rho$ is nonnegative and locally bounded.
+
+\smallskip\noindent\emph{Separation.}
+For each connected smoothly bounded domain $V\Subset X$, consider the convex set
+\[
+ \mathcal C_V=\left\{\frac{\ddc A}{dV}:
+ A\in C^\infty_c(V,\Lambda^{1,1}_{\R}),\quad A\ge0,\quad
+ \int_V A\wedge\omega=1\right\}\subset C^0(\overline V,\R).
+\]
+If $0\in\overline{\mathcal C_V}$ for some $V$, choose $A_j$ with
+$\|\ddc A_j/dV\|_\infty\to0$. Extend the $A_j$ by zero to $X$. By positivity
+and the mass bound, a subsequence converges weakly to a current $T$ with
+\[
+ T\ge0,\qquad \supp T\subset K_0:=\overline V,\qquad
+ \ddc T=0,\qquad \int_X T\wedge\omega=1.
+\]
+Otherwise, for each $V$ the Hahn--Banach theorem separates $0$ from
+$\overline{\mathcal C_V}$. The separating functional is a signed measure
+$\mu$ on $\overline V$. Write $\langle v_0,f\,dV\rangle=\int f\,d\mu$
+for $f\in C^\infty_c(V)$. By homogeneity, for some $\eta>0$,
+\[
+ \langle\ddc v_0,A\rangle=\langle v_0,\ddc A\rangle
+ \ge\eta\int_V A\wedge\omega\qquad(A\ge0).
+\]
+On a surface these tests give $\ddc v_0\ge\eta\omega$, so $v_0$ has
+a strictly psh representative on $V$.
+
+\smallskip\noindent\emph{Case 1. A negative psh potential.}
+Suppose $0\in\overline{\mathcal C_V}$ for some $V$. Given a compact
+$Q\subset X$, take a compact connected neighborhood $H$ of $Q\cup K_0$.
+Choose $c>\sup_H\rho+1$ and let $U$ be the component of $\{\rho<c\}$
+containing $H$. Choose a connected smoothly bounded $W\Subset X$ containing
+$K_1=\overline{\{\rho<c+1\}}$. The locally bounded function $\rho$ has
+zero Lelong numbers. By \cite[Theorem~2]{BlockiKolodziej2007} there are
+smooth $s_j\downarrow\rho$ near $\overline W$ with
+$\ddc s_j\ge-\delta_j\omega$, where $\delta_j\downarrow0$.
+Write $L=\mathcal L_\omega$. Solve $Lp=1$ on $W$ with $p|_{\partial W}=0$,
+then add a constant so that $p\ge0$. Since $\Lambda_\omega\omega=2$,
+the functions $r_j=s_j+2\delta_jp$ satisfy, for a fixed $C>0$,
+\[
+ r_j\downarrow\rho,\qquad Lr_j\ge0,\qquad
+ \ddc r_j\ge-\epsilon_j\omega,\qquad \epsilon_j=C\delta_j\downarrow0.
+\]
+Choose $0\le\xi\in C^\infty_c(W)$ equal to one near $K_1$. The product
+rule, $0\le r_j\le r_1$, and integration by parts give
+\[
+ \int_{K_1}|dr_j|^2\,dV\le C\int_W\xi L(r_j^2)\,dV
+ =C\int_W r_j^2L^*\xi\,dV\le C'.
+\]
+Set $h_j=\sqrt{\epsilon_j}$. The band $c-2h_j<r_j<c-h_j$ lies in $K_1$
+since $\rho\le r_j$. Coarea and Sard's theorem give a regular value
+$c_j\in(c-2h_j,c-h_j)$ such that
+\[
+ \int_{\{r_j=c_j\}\cap W}|dr_j|\,d\sigma\le C'/h_j.
+\]
+Pass to a subsequence with $c_j\uparrow c$. The sets $\{r_j<c_j\}\cap W$
+increase to $\{\rho<c\}$, so they eventually contain $H$. Their components
+$U_j$ containing $H$ exhaust $U$, since each point of $U$ can be joined to $H$
+by a compact path in $U$. Also $\overline U_j\subset K_1\cap\{\rho<c\}$
+because $r_j\ge\rho$ and $c_j<c$. Thus $U_j\Subset U$.
+
+Solve $Lu_j=\Lambda_\omega A_j$ on $U_j$ with zero boundary values.
+Let $G_W$ be the positive Dirichlet Green kernel of $-L$ relative to
+$dV$. By comparison,
+\[
+ 0\le -u_j(x)\le\int_{K_0}G_W(x,y)\,\Lambda_\omega A_j(y)\,dV(y).
+\]
+Here $\int_W\Lambda_\omega A_j\,dV=\int_W A_j\wedge\omega=1$. Also
+\[
+ \int_{K_1}G_W(x,y)\,dV(x)\le G_W^*\xi(y)
+ :=\int_W G_W(x,y)\xi(x)\,dV(x),
+\]
+and $G_W^*\xi$ is bounded on $K_0$ by interior elliptic regularity. Hence
+$\|u_j\|_{L^1(U_j)}\le C$. The kernel is bounded on $D\times K_0$
+for every compact $D\subset W\setminus K_0$, so $|u_j|\le C_D$ on $D\cap U_j$.
+
+Choose $d>0$ and a compact neighborhood $D_0$ of $K_0$ on which
+$\rho<c-3d$. Then $r_j<c-2d$ on $D_0$ for large $j$. On
+$U_j\cap\{r_j>c-d\}$, $-u_j$ is $L$-harmonic. It vanishes on
+$\partial U_j$ and is uniformly bounded on the inner boundary, which
+lies in $K_1\setminus D_0^\circ$. Since $c_j-(c-d)>d/2$ for large $j$,
+comparison with the $L$-superharmonic function $C(c_j-r_j)$ gives
+\[
+ 0\le -u_j\le C(c_j-r_j)\qquad\text{on }U_j\cap\{r_j>c-d\}.
+\]
+Along $\partial U_j$ write $du_j=b_j\,dr_j$. The last inequality, applied
+in the inward normal direction, gives $|b_j|\le C$. On the boundary,
+$d^cu_j=b_jd^cr_j$ after restriction, so
+$d^cu_j\wedge\ddc u_j=b_j^2d^cr_j\wedge\ddc r_j$ there.
+Only the restriction of $\ddc r_j$ to the complex tangent line enters
+this product, and $0\le d^cr_j\wedge\omega\le C|dr_j|\,d\sigma$ in the
+outward orientation. Thus Stokes' theorem and the choice of $c_j$ give
+\[
+ \int_{U_j}(\ddc u_j)^2
+ =\int_{\partial U_j}b_j^2\,d^cr_j\wedge\ddc r_j
+ \ge-C\epsilon_j\int_{\partial U_j}|dr_j|\,d\sigma\ge-C'h_j.
+\]
+The trace equation makes $B_j=A_j-\ddc u_j$ primitive. By
+\eqref{eq:surface-primitive-square} and integration by parts, as in
+\cite[\S2]{Buchdahl1999},
+\begin{align*}
+ \|B_j\|_{L^2(U_j)}^2
+ &=-\int_{U_j}A_j^2+2\int_{U_j}u_j\,\ddc A_j-\int_{U_j}(\ddc u_j)^2\\
+ &\le 2\|u_j\|_{L^1(U_j)}\|\ddc A_j/dV\|_\infty+C'h_j\longrightarrow0 .
+\end{align*}
+Here $A_j^2\ge0$ and $\supp A_j\subset K_0\Subset U_j$. Extend $u_j$
+by zero. The $L^1$ bound gives a subsequential limit $u$ in distributions.
+Every test form compactly supported in $U$ is eventually supported in
+$U_j$, so $\ddc u=\lim_j(A_j-B_j)=T$ on $U$. Its psh representative
+satisfies $u\le0$ and is pluriharmonic on $U\setminus K_0$. Since
+$T\ne0$, the maximum principle gives $u<0$.
+
+Fix $x\in\partial U$ and a coordinate ball about $x$ compactly contained in
+$W\setminus K_0$. There $w_j=-u_j$, extended by zero, is a nonnegative
+$L$-subsolution by the pasting lemma, since it is $L$-harmonic in $U_j$ and vanishes on $\partial U_j$.
+On the ball, $w_j\le C(c-\rho)_+$. On the outer collar this follows
+from $c_j-r_j\le c-\rho$. On $U_j\cap\{r_j\le c-d\}$ we have
+$c-\rho\ge d$ and $w_j\le C$ by the Green kernel bound. Let $B_r$ be
+the Euclidean ball of radius $r$ centered at $x$ in these coordinates.
+Since $x\in\partial U$, we have $\rho(x)\ge c$. The submean inequality gives
+\[
+ \frac1{|B_r|}\int_{B_r}(c-\rho)_+\,dx
+ \le\frac1{|B_r|}\int_{B_r}(\rho(x)-\rho)_+\,dx
+ \le\sup_{B_r}\rho-\rho(x)\longrightarrow0
+\]
+by upper semicontinuity. The interior estimate for nonnegative
+subsolutions of $L$ now gives, uniformly in $j$,
+\[
+ \sup_{B_{r/2}}w_j\le \frac{C}{|B_r|}\int_{B_r}w_j\,dx
+ \le \frac{C'}{|B_r|}\int_{B_r}(c-\rho)_+\,dx\longrightarrow0
+ \qquad (r\downarrow0).
+\]
+The same bound holds for $-u$ on $B_{r/2}\cap U$ by distributional
+convergence and continuity there. Thus $u\to0$ at $x$. Compactness of
+$\partial U$ makes the boundary limit uniform.
+
+Upper semicontinuity and compactness give $\sup_H u<0$. Choose a regular value $s\in(\sup_Hu,0)$ of
+$u|_{U\setminus K_0}$. The component of $\{u<s\}$ containing $H$
+is relatively compact in $U$ by the boundary limit. Since $K_0\subset
+H\subset\{u<s\}$, its boundary lies in the regular level $\{u=s\}$
+in $U\setminus K_0$ and has pluriharmonic defining function $u-s$.
+Lemma~\ref{lem:surface-annuli} gives a smooth psh exhaustion of $X$.
+
+\smallskip\noindent\emph{Case 2. Strongly pseudoconvex domains.}
+Suppose $0\notin\overline{\mathcal C_V}$ for every $V$. We shall show
+that each compact subset of $X$ lies in a relatively compact domain
+with smooth strongly pseudoconvex boundary.
+
+By separation, every compact subset has a neighborhood on which
+$\ddc v_0\ge\eta\omega$ for some $\eta>0$. On a smaller neighborhood,
+Demailly's regularization gives a psh function $v$ such that
+\[
+ \ddc v\ge\delta\omega,\qquad
+ v=\alpha\log\Bigl(\sum_k|f_k|^2\Bigr)+O(1)\quad\text{locally},
+\]
+where $\delta>0$, $\alpha>0$, and the $f_k$ are holomorphic.
+Indeed, on a relatively compact set the error in the Levi lower bound
+can be taken smaller than $\eta/2$
+\cite[Proposition~3.7 and the remark after Theorem~1.1]{Demailly1992Surface}.
+In particular $Z=\{v=-\infty\}$ is analytic and $v$ is locally bounded
+off $Z$.
+
+We first show that the compact irreducible curves in $X$ form a
+locally finite family. Let $H\subset X$ be compact. The function
+$\rho$ is constant on each compact irreducible curve, by the maximum
+principle on its normalization. Hence every such curve meeting $H$
+lies in $D=\{\rho<1+\sup_H\rho\}\Subset X$. Choose $v$ as above
+near $\overline D$. If a compact curve $C\subset D$ were not contained
+in $Z$, the pullback of $v$ to its normalization would be subharmonic
+and strictly subharmonic on a disc over $C_{\rm reg}\setminus Z$.
+This contradicts compactness. Thus each $C$ is a component of $Z$,
+and only finitely many meet $H$. On each connected component of the
+union of the compact curves, $\rho$ is constant. Such a component
+therefore lies in a relatively compact sublevel of $\rho$ and is a
+finite union of compact curves.
+
+Fix a connected compact set $Q$ and $a>\sup_Q\rho+3$. Choose a compact
+connected neighborhood of $\overline{\{\rho<a+3\}}\cup Q$ and adjoin
+the components of the union of compact curves that meet this
+neighborhood. The enlarged set is compact and connected, and the union
+of the remaining curves is closed and disjoint from it. We can
+therefore enclose it in a smoothly bounded connected domain $W\Subset X$
+whose closure misses all remaining curves. Then $\partial W$ meets no
+compact curve and $\rho\ge a+3$ near $\partial W$.
+
+Choose $v$ with the above properties on a neighborhood of $\overline W$,
+and let $C_1,\ldots,C_N$ be the compact irreducible curves in $W$.
+Write $a_i>0$ for the coefficient of $[C_i]$ in the Siu decomposition
+of $\ddc v$ \cite{Siu1974Surface}. Give $\mathcal O(C_i)$ a smooth
+Hermitian metric, with curvature $\Theta_i$ and canonical section $s_i$,
+so that $\ddc\log\|s_i\|^2=[C_i]-\Theta_i$. Put
+\[
+ \theta=-\sum_i a_i\Theta_i,\qquad
+ \phi=v-\sum_i a_i\log\|s_i\|^2,\qquad
+ S=\theta+\ddc\phi=\ddc v-\sum_i a_i[C_i].
+\]
+The difference defining $\phi$ is taken in $L^1_{\rm loc}$.
+The Siu decomposition gives $S\ge0$. Off $\bigcup_i C_i$ we have
+$S=\ddc v\ge\delta\omega$. Since the smooth form $\omega$ gives no
+mass to the curves, $S\ge\delta\omega$ everywhere.
+
+We claim that $\int_{C_i}\theta>0$ for every $i$. At a general point
+of $C_i$, factor the common power of a local defining equation of
+$C_i$ out of the $f_k$. At least one of the remaining factors is a
+unit, so $\phi$ is locally bounded there. Let $\nu_i:\widetilde C_i\to C_i$
+be the normalization. Locally write $\theta=\ddc\tau$ and take the psh
+representative of $\phi+\tau$. Its pullback to $\widetilde C_i$ is
+subharmonic and is not identically $-\infty$. Thus
+\[
+ \mu_i=\nu_i^*\theta+\ddc(\phi\circ\nu_i)
+\]
+is a positive measure. To see that it has positive mass on a disc over the smooth
+locus, choose in local coordinates $\kappa>0$ so that
+$\kappa\ddc|z|^2\le\delta\omega$ and restrict the psh function
+$\phi+\tau-\kappa|z|^2$ to the disc. Stokes' theorem on the compact
+Riemann surface $\widetilde C_i$ gives
+$\int_{C_i}\theta=\int_{\widetilde C_i}\mu_i>0$.
+
+We next find $F\in C^\infty(X,\R)$ with $\theta+\ddc F>0$ on
+$\overline W$. Let $R$ be a positive $\ddc$-closed $(1,1)$-current
+supported on $\overline W$. To see that $\supp R\subset Z$, choose a
+coordinate ball $B\Subset\{v>-\infty\}$ in the neighborhood where $v$
+is defined, and a smooth form $0\le\beta\le\delta\omega$ supported in
+$B$, positive definite on a smaller ball. For large $M$,
+$w=\max\{v,-M\}$ agrees with $v$ near $\supp\beta$, hence
+$\ddc w\ge\beta$. The function $w$ is locally bounded, so
+\cite[Theorem~2]{BlockiKolodziej2007} gives smooth $w_j$ near
+$\overline W$ with $\ddc w_j\ge\beta-\varepsilon_j\omega$,
+$\varepsilon_j\downarrow0$. Testing with $R$, using a cutoff equal to
+one near $\overline W$, gives
+\[
+ 0=\langle R,\ddc w_j\rangle
+ \ge\langle R,\beta\rangle-\varepsilon_j\langle R,\omega\rangle .
+\]
+It follows that $R$ vanishes on the smaller ball.
+
+If $R\ne0$, its support in $Z$ has locally finite two-dimensional
+Hausdorff measure. By \cite[Theorem~4.6]{DinhLawrence2003Surface},
+its support is a compact analytic curve and $R$ has a weakly
+pluriharmonic density there. On each normalized component the density
+is bounded and harmonic away from finitely many points. It extends
+harmonically across those points and is therefore constant. Hence
+\[
+ R=\sum_i b_i[C_i],\qquad b_i\ge0,\qquad
+ \langle R,\theta\rangle=\sum_i b_i\int_{C_i}\theta>0 .
+\]
+If $\{\theta+\ddc F:F\in C^\infty(X,\R)\}$ restricted to $\overline W$
+missed the open cone of positive definite continuous $(1,1)$-forms,
+Hahn--Banach separation would give a nonzero positive current $R$
+supported on $\overline W$ with
+$\langle R,\ddc F\rangle=0$ for all $F$ and
+$\langle R,\theta\rangle\le0$. The preceding description of $R$ rules this out, including when $N=0$.
+
+Choose $F$ as above and set $g=F+\sum_i a_i\log\|s_i\|^2$. Off the
+curves, $g$ is smooth and $\ddc g=\theta+\ddc F\ge m\omega$ on
+$\overline W$ for some $m>0$. It is bounded above on $\overline W$,
+bounded near $\partial W$, and tends to $-\infty$ along each $C_i$.
+Choose $\varepsilon>0$ so that $\varepsilon g\le1$ on $\overline W$
+and $\varepsilon g\ge-1$ near $\partial W$. As in Case~1, choose
+smooth $s_j\downarrow\rho$ near $\overline W$ with
+$\ddc s_j\ge-\delta_j\omega$, $\delta_j\downarrow0$. For large $j$,
+$\delta_j<\varepsilon m$ and $s_j<a-2$ on $Q$ by monotonicity and
+compactness. Then $s_j+\varepsilon g$ is strictly psh off the curves,
+with
+\[
+ s_j+\varepsilon g<a-1\quad\text{on }Q,\qquad
+ s_j+\varepsilon g\ge a+2\quad\text{near }\partial W .
+\]
+For a regular value $b\in(a-1,a+1)$ the component of
+$\{s_j+\varepsilon g<b\}$ containing $Q$ is relatively compact in
+$W$. Its boundary misses the curves and is smooth and strongly
+pseudoconvex. By Grauert's theorem the domain is $1$-convex
+\cite{Grauert1962}. Taking each successive $Q$ to contain the
+preceding closure and the next member of a compact exhaustion gives
+an increasing union of such domains. Since $X$ admits the psh
+exhaustion $\rho$, it is holomorphically convex by
+\cite[Proposition~4.3]{Vajaitu2022}. A smooth strictly psh exhaustion
+of its Stein Remmert reduction pulls back to a smooth psh exhaustion of $X$.
+\end{proof}
+
+\subsection{Descent to a normal surface}
+\label{subsec:normal-surface-descent}
+
+Let $\pi:X\to Y$ be a good resolution of a normal surface, biholomorphic over $Y_{\rm reg}$,
+whose reduced exceptional divisor has simple normal crossings. Since
+$Y$ is normal, $\pi_*\OO_X=\OO_Y$ and the fibers of $\pi$ are connected.
+
+\begin{lemma}\label{lem:surface-fiber-descent}
+Let $p\in Y_{\rm sing}$ and $E=\pi^{-1}(p)_{\rm red}$. If $v$ is
+pluriharmonic near $E$, there exist a neighborhood $B$ of $p$ and
+$g\in\OO_Y(B)$ such that $v=\operatorname{Re}(g\circ\pi)$ on $\pi^{-1}(B)$.
 \end{lemma}
-\begin{proof}
-By \cite[Lemma~B.2]{DNS22}, there is a decomposition
-\[
- T=\Omega+\partial R+\barp\overline R
-                  +\sqrt{-1}\partial\barp u
-\]
-with $\Omega$ a smooth real closed $(1,1)$-form, $R$ a
-$(0,1)$-current, and $u$ a real distribution. Set
-$\alpha_T=[\Omega]\in H^{1,1}(S,\R)$.
-If $\eta$ is a smooth real closed $(1,1)$-form, then
-$\partial\eta=\barp\eta=0$, since these two terms have
-distinct bidegrees. Integration by parts on $S$ gives
-\[
- \langle T-\Omega,\eta\rangle=0,
- \qquad
- \int_S T\wedge\eta
- =\int_S\Omega\wedge\eta
- =\alpha_T\cdot[\eta].
-\]
-This proves \eqref{eq:current-class-pairing}. The intersection
-pairing on $H^{1,1}(S,\R)$ is nondegenerate, so these pairings
-determine $\alpha_T$ uniquely; in particular, it is independent
-of the decomposition. If $dT=0$, its usual cohomology class
-$[T]\in H^{1,1}(S,\R)$ satisfies the same pairing identities.
-Uniqueness therefore gives $\alpha_T=[T]$.
-
-The forms $\barp R$ and $\partial\overline R$ belong to $L^2$
-by the same decomposition. Hence the energy
-\[
- E(T):=\int_S\barp R\wedge\partial\overline R
-\]
-is finite and nonnegative. It is independent of the decomposition,
-and $E(T)=0$ if and only if $dT=0$
-\cite[Appendix~B, (B.4) and the subsequent discussion]{DNS22}.
-
-Since all Lelong numbers vanish, the set
-$\{x\in S:\nu(T,x)>0\}$ is empty. Thus the no-mass hypotheses
-of \cite[Theorem~2.2]{DNS22} hold for $T_1=T_2=T$.
-Choose a tangent current of $T\otimes T$ along the diagonal,
-and let $\vartheta$ be its associated positive measure on the
-diagonal. The mass formula \cite[Theorem~2.2(2), (2.3)]{DNS22}
-gives
-\[
- \|\vartheta\|=\int_S\Omega\wedge\Omega-2E(T),
- \qquad
- \alpha_T^2=\|\vartheta\|+2E(T)\ge2E(T)\ge0.
-\]
-If $dT\ne0$, then $E(T)>0$, so $\alpha_T^2>0$.
-This proves \eqref{eq:DNS-inequality}.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:divisor-regularization}]
-If $r:X\to Y$ is a proper modification of a Stein space, choose
-a smooth strictly psh exhaustion $\tau$ of $Y$. Then $\tau\circ r$
-is smooth and psh, and its sublevel sets are compact by properness
-of $r$. This proves the first assertion in this case.
-
-Suppose henceforth that $X$ is not a modification of a Stein space,
-and fix a K\"ahler form $\omega$ on $S$.
-Lemma~\ref{lem:level-averaging} gives a positive $\ddc$-closed
-current $T$ of mass one, with support in a compact set $K\Subset X$
-and with all Lelong numbers zero.
-By Lemma~\ref{lem:surface-current-inequality}, its associated class
-$\alpha=\alpha_T\in H^{1,1}(S,\R)$ satisfies
-\begin{equation}\label{eq:alpha-basic}
- \alpha\cdot[\omega]=1,\qquad \alpha^2\ge0,
- \qquad dT\ne0\Longrightarrow\alpha^2>0.
-\end{equation}
-In particular, $\alpha\ne0$.
-
-We first show that $\alpha$ is orthogonal to every boundary curve.
-For each $D_j$, choose a smooth Hermitian metric $k_j$ on
-$\OO_S(D_j)$ with curvature $\theta_j$ representing $[D_j]$,
-and let $s_j$ be its canonical section. Choose
-$\chi\in C_c^\infty(X)$ equal to one near $K$.
-Since $s_j$ is nonvanishing on $X$, the function
-$v_j=\chi\log\|s_j\|_{k_j}^2$, extended by zero, is smooth on $S$.
-Poincar\'e--Lelong gives $\ddc v_j=-\theta_j$ near $K$.
-Using $\supp T\subset K$ and $\ddc T=0$, we obtain
-\begin{equation}\label{eq:alpha-boundary-orthogonality}
- \alpha\cdot[D_j]
- =\langle T,\theta_j\rangle
- =-\langle T,\ddc v_j\rangle
- =-\langle\ddc T,v_j\rangle=0.
-\end{equation}
-
-Let $E$ be a connected component of $D$, and let $\lambda_E$
-be the largest eigenvalue of its intersection matrix $I_E$.
-If $\lambda_E<0$, then $I_E$ is negative definite, contradicting
-Lemma~\ref{lem:surface-boundary-tools}\textup{(i)} and the existence
-of a continuous psh exhaustion of $X$.
-If $\lambda_E>0$, choose a real eigenvector $b=(b_j)\ne0$ and set
-\[
- \beta=\sum_{D_j\subset E}b_j[D_j].
-\]
-Then
-\[
- \beta^2=b^{\mathsf T}I_Eb
-         =\lambda_E\sum_j b_j^2>0,
- \qquad \alpha\cdot\beta=0.
-\]
-The Hodge index theorem makes the intersection form negative
-definite on $\beta^\perp$. Since $\alpha\ne0$, this would give
-$\alpha^2<0$, contrary to \eqref{eq:alpha-basic}.
-Therefore $\lambda_E=0$.
-
-The off-diagonal entries of $I_E$ are nonnegative, and its
-intersection graph is connected. For sufficiently large $q>0$,
-the matrix $I_E+q\,\mathrm{Id}$ is nonnegative and irreducible.
-Perron--Frobenius shows that its largest eigenvalue $q$ is simple
-and has a strictly positive eigenvector. Thus $\ker I_E$ is
-one-dimensional and contains a strictly positive vector.
-Since $I_E$ has integer entries, its kernel has a rational
-generator; choosing its sign and clearing denominators gives
-positive integers $a_j$ such that
-\[
- A_E:=\sum_{D_j\subset E}a_jD_j,
- \qquad A_E\cdot D_j=0\quad(D_j\subset E).
-\]
-Distinct connected boundary components are disjoint. Summing
-the divisors $A_E$ over these components therefore gives
-\begin{equation}\label{eq:full-support-null-divisor}
- A=\sum_j a_jD_j,\qquad a_j\in\mathbb Z_{>0},\qquad
- \supp A=D,\qquad A\cdot D_j=A^2=0.
-\end{equation}
-
-We next identify $\alpha$. Since $A$ is nonzero and effective,
-$\int_A\omega>0$. Put
-\[
- c=\left(\int_A\omega\right)^{-1},
- \qquad v=\alpha-c[A].
-\]
-By \eqref{eq:alpha-boundary-orthogonality}, we have
-$\alpha\cdot[A]=0$, and hence
-\[
- v\cdot[\omega]=1-c\int_A\omega=0,
- \qquad
- v^2=\alpha^2-2c\alpha\cdot[A]+c^2A^2=\alpha^2\ge0.
-\]
-By the Hodge index theorem, the intersection form is negative
-definite on $[\omega]^\perp$, so $v=0$. Consequently $\alpha=c[A]$ and
-$\alpha^2=c^2A^2=0$. By \eqref{eq:alpha-basic}, this forces $dT=0$;
-Lemma~\ref{lem:surface-current-inequality} then identifies
-$\alpha$ with $[T]$. Thus
-\begin{equation}\label{eq:closed-current-null-class}
- dT=0,\qquad [T]=\alpha=c[A],\qquad
- c=\left(\int_A\omega\right)^{-1}>0.
-\end{equation}
-
-The closed currents $T$ and $c[A]$ therefore represent the same
-cohomology class. The $\ddc$-lemma for currents on the compact
-K\"ahler surface $S$ supplies a real distribution $u$ such that
-\begin{equation}\label{eq:global-log-potential}
- \ddc u=T-c[A].
-\end{equation}
-Here $[A]$ denotes the current of integration over $A$.
-Choose a neighborhood $U$ of $D$ disjoint from $K$.
-On a holomorphic trivializing chart $U_j\subset U$ for
-$\OO_S(A)$, write its canonical section as $s_A=f_j e_j$.
-Since $T=0$ on $U$, Poincar\'e--Lelong gives
-\[
- \ddc\bigl(u+c\log|f_j|^2\bigr)
- =-c[A]+c[A]=0\qquad\text{on }U_j
-\]
-in the sense of distributions. Taking the trace in local
-coordinates shows that this distribution is harmonic.
-Elliptic regularity therefore makes it smooth, and its
-vanishing $\ddc$ makes it pluriharmonic. Thus
-\begin{equation}\label{eq:local-log-collar}
- u=-c\log|f_j|^2+h_j,
- \qquad h_j\text{ smooth and pluriharmonic on }U_j.
-\end{equation}
-
-Set $b_j=h_j/c$. On an overlap, write $e_k=g_{jk}e_j$.
-Then $f_k=g_{jk}^{-1}f_j$, so
-\[
- b_k=b_j-\log|g_{jk}|^2,\qquad \ddc b_j=0.
-\]
-These identities hold first off $D$ and then everywhere on the
-overlap by smoothness. Consequently,
-$\|e_j\|_{h_{\mathrm{flat}}}^2=e^{-b_j}$ defines a smooth Hermitian
-metric on $\OO_S(A)|_U$ with zero curvature.
-
-To extend the metric globally, choose a smooth Hermitian metric
-$h_0$ on $\OO_S(A)$. There is a smooth real function $b$ on $U$
-such that $h_{\mathrm{flat}}=e^{-b}h_0$.
-Choose $\zeta\in C_c^\infty(U)$ equal to one on a smaller
-neighborhood $U'$ of $D$, and extend $\zeta b$ by zero to $S$.
-Then
-\[
- h=e^{-\zeta b}h_0
-\]
-is a global smooth Hermitian metric agreeing with
-$h_{\mathrm{flat}}$ on $U'$, and hence has zero curvature there.
-
-On $U'\setminus D$, define
-\[
- \Phi:=-\log\|s_A\|_h^2
-      =-\log|f_j|^2+b_j=u/c.
-\]
-This is a smooth pluriharmonic function. Since every coefficient
-of $A$ is positive, the zero locus of $s_A$ is exactly $D$.
-The smoothness of $h$ and compactness of $D$ imply that
-$\|s_A\|_h^2$ tends uniformly to zero along $D$.
-Thus $\Phi$ tends uniformly to $+\infty$, giving a smooth
-divergent psh collar along every connected boundary component.
-Lemma~\ref{lem:surface-boundary-tools}\textup{(ii)} extends these
-collars to a smooth psh exhaustion of $X$.
-\end{proof}
-
-\begin{corollary}[Normal surfaces]
-\label{cor:normal-divisor-regularization}
-Let $S$ be a normal compact connected K\"ahler surface and $D\ne0$
-an effective Weil divisor. If $X=S\setminus\supp D$ admits a
-continuous psh exhaustion, then it admits a smooth psh exhaustion.
-The latter can be chosen constant on a neighborhood of the singular
-set of $X$.
-\end{corollary}
 
 \begin{proof}
-Choose a projective resolution $\pi:\widetilde S\to S$ that is
-biholomorphic over the smooth locus $S_{\mathrm{reg}}$. The surface
-$\widetilde S$ is smooth compact K\"ahler
-\cite[\S2, Theorem~2.4 and the preceding discussion]{GrafSchwald2021}.
-Resolving the inverse image of the boundary further, if necessary,
-we may assume that its reduced support is a divisor $\widetilde D$
-with simple normal crossings. Thus
-\[
- \supp\widetilde D=\pi^{-1}(\supp D),\qquad
- \widetilde X:=\widetilde S\setminus\supp\widetilde D=\pi^{-1}(X),
-\]
-and $\pi$ remains biholomorphic over
-$S_{\mathrm{reg}}\setminus\supp D$.
-Only the support of $D$ is used here; no Cartier assumption on $D$
-is required. Exceptional curves over singular points lying in $X$
-remain in $\widetilde X$.
+The restriction of $v$ to each component of $E$ is harmonic and hence
+constant. Since $E$ is connected, $v|_E=a$ for some $a\in\R$. Cover $E$
+by finitely many coordinate polydiscs $W_i$ such that $E\cap W_i$ is a
+disc or two intersecting discs. Write $v-a=\operatorname{Re}f_i$ on
+$W_i$, with $f_i$ holomorphic. On each disc $f_i$ is an imaginary
+constant, and the constants agree at an intersection. Subtracting this
+constant gives $f_i|_{E\cap W_i}=0$
+\cite[proof of Lemma~4.1]{MongodiSlodkowskiTomassini2018}.
 
-If $\rho$ is the given continuous psh exhaustion of $X$, then
-$\rho\circ\pi$ is a continuous psh exhaustion of $\widetilde X$,
-since $\pi|_{\widetilde X}$ is proper. Applying
-Theorem~\ref{thm:divisor-regularization} to
-$(\widetilde S,\widetilde D)$ gives a smooth psh exhaustion $F$
-of $\widetilde X$.
-
-Normality and compactness of $S$ imply that
+On $W_i\cap W_j$, $f_i-f_j$ is locally constant and vanishes near each
+point of $E\cap W_i\cap W_j$. Take smaller polydiscs $W'_i\Subset W_i$
+still covering $E$. The closure of
+$\{f_i\ne f_j\}\cap W'_i\cap W'_j$ misses $E$, since any limit point
+on $E$ would lie in $W_i\cap W_j$. Removing these finitely many closures
+from $\bigcup_i W'_i$ gives a neighborhood $N$ of $E$ on which the
+$f_i$ glue to a holomorphic function $f$. Properness of $\pi$ gives
 \[
- K:=X\cap\operatorname{Sing}S
+ B=Y\setminus\pi(X\setminus N)\ni p,\qquad \pi^{-1}(B)\subset N .
 \]
-is finite. The proper surjective map
-$\pi|_{\widetilde X}:\widetilde X\to X$ is biholomorphic outside
-$K$. The reduced-space $C^\infty$ case of
-Proposition~\ref{prop:compact-modification} therefore gives a smooth
-psh exhaustion of $X$. In that proof, $F$ is composed with a smooth
-convex nondecreasing function that is constant near $\pi^{-1}(K)$;
-the descended exhaustion is consequently constant on a neighborhood
-of $K=\operatorname{Sing}X$.
+By $\pi_*\OO_X=\OO_Y$ we have $a+f=g\circ\pi$ on $\pi^{-1}(B)$.
+Taking real parts proves the lemma.
 \end{proof}
 
-\begin{corollary}\label{cor:quasiprojective-regularization}
-Every normal complex quasi-projective surface with a continuous
-psh exhaustion has a smooth psh exhaustion.
-\end{corollary}
+\begin{proof}[Proof of Theorem~\ref{thm:surface-introduction}]
+Condition \textup{(iii)} implies \textup{(i)}. Proper pullback gives
+\textup{(i)}$\Rightarrow$\textup{(ii)} for every resolution. Conversely,
+if $\sigma:X_0\to Y$ is a resolution as in \textup{(ii)}, then its
+fibers are compact and connected. By the maximum principle a psh
+exhaustion $u_0$ on $X_0$ is constant on each fiber. The function
+$\rho_Y$ defined by $u_0=\rho_Y\circ\sigma$ is psh by
+\cite[Proposition~3.1(b)]{Vajaitu2022}. It is exhaustive since
+$\{\rho_Y<t\}=\sigma(\{u_0<t\})\Subset Y$ for all $t\in\R$.
+This gives \textup{(ii)}$\Rightarrow$\textup{(i)}.
 
-\begin{proof}
-Let $\rho$ be a continuous psh exhaustion of $X$.
-Since $X$ is quasi-projective, it has finitely many connected
-components, each open and closed. The restriction of $\rho$
-to each component is again an exhaustion, and compact components
-admit constant smooth psh exhaustions. We first treat a connected
-noncompact component, still denoted by $X$.
+For \textup{(i)}$\Rightarrow$\textup{(iii)}, a constant suffices if $Y$
+is compact. Otherwise, choose a psh exhaustion $\rho_Y$ of $Y$ and put
+$\rho=\max\{\rho_Y,0\}\circ\pi$ on the good resolution above.
 
-Choose a projective resolution $\pi:\widetilde X\to X$ that is
-biholomorphic over $X_{\mathrm{reg}}$. Then $\widetilde X$ is smooth
-and quasi-projective, and $\rho\circ\pi$ is a continuous psh
-exhaustion. Resolve a projective closure of $\widetilde X$,
-preserving its smooth open subset $\widetilde X$, and then
-principalize the boundary ideal by blowups supported outside
-$\widetilde X$
-\cite[Theorems~1.0.1 and~1.0.2]{Wlodarczyk05}.
-The boundary may contain isolated points, which principalization
-also replaces by divisors. This gives a smooth projective surface
-$S$ and a reduced simple normal crossings divisor $D\ne0$ with
-$\widetilde X\simeq S\setminus D$.
-Theorem~\ref{thm:divisor-regularization} now supplies a smooth
-psh exhaustion of $\widetilde X$.
+Suppose first that $X$ is holomorphically convex. Then so is $Y$.
+Indeed, $\OO(X)=\pi^*\OO(Y)$, so for every compact $K\subset Y$ the
+holomorphic hulls satisfy
+\[
+ \pi^{-1}(\widehat K_Y)=\widehat{\pi^{-1}(K)}_X .
+\]
+Let $q:Y\to Z$ be the Remmert reduction. The set $A=q(Y_{\rm sing})$
+is locally finite in $Z$, since $q$ is proper and $Y_{\rm sing}$
+is closed and discrete. We modify a smooth strictly psh exhaustion $h$
+of the Stein space $Z$ near the points of $A$.
 
-Since $X$ is a normal algebraic surface, $\operatorname{Sing}X$
-is finite. Proposition~\ref{prop:compact-modification}, in its
-reduced-space $C^\infty$ form, descends a smooth psh exhaustion
-to $X$.
+Choose pairwise disjoint, locally finite embedding neighborhoods of these
+points. Center the coordinates at the given point and let $H$ be a smooth
+strictly psh ambient extension of $h$. Subtracting the real part of a
+holomorphic polynomial $P$ of degree at most two gives
+\[
+ R(z)=H(z)-\operatorname{Re}P(z)
+     =\sum_{j,k}H_{j\bar k}(0)z_j\bar z_k+o(|z|^2)
+     \ge c|z|^2\qquad (|z|\le r)
+\]
+for some $c,r>0$. Choose $0<2\delta<cr^2$ and a smooth convex
+nondecreasing $\chi\ge\mathrm{id}$, constant on $(-\infty,\delta]$
+and equal to the identity on $[2\delta,\infty)$. Then
+$\widetilde H=\operatorname{Re}P+\chi(R)$ is psh, since
+\[
+ \ddc\widetilde H=\chi'(R)\ddc H+
+       \frac{i}{2\pi}\chi''(R)\,\partial R\wedge\bar\partial R\ge0 .
+\]
+It agrees with $H$ near $|z|=r$ and with $\operatorname{Re}P+\chi(0)$
+near $0$. These local replacements give a smooth psh exhaustion
+$\widetilde h\ge h$ on $Z$. Its pullback $\psi=\widetilde h\circ q$
+satisfies \textup{(iii)}.
 
-Applying this construction to every noncompact component
-and choosing constants on the compact components gives
-a smooth psh function on the original surface.
-Its sublevel sets are finite unions of compact sets,
-so it is an exhaustion.
+Suppose now that $X$ is not holomorphically convex. Then Case~1 of the
+proof of Theorem~\ref{thm:smooth-surface-general} applies. Given a compact
+set $Q\subset X$, take $H$, $K_0$, $U$ and $u$ as in that proof, so
+$Q\cup K_0\subset H\Subset U$. The function $u<0$ is pluriharmonic on
+$U\setminus K_0$ and tends to zero at $\partial U$. Each fiber meeting
+$U$ lies in $U$, since $\rho$ is constant on the connected fibers and
+$U$ is a component of $\{\rho<c\}$. Only finitely many exceptional fibers
+meet $U$, since $P=\pi(U)\cap Y_{\rm sing}\subset\pi(\overline U)$
+and $Y_{\rm sing}$ is closed and discrete. On each such fiber
+the maximum principle gives $u|_{\pi^{-1}(p)}=\gamma_p\in[-\infty,0)$.
+Choose a regular value of $u|_{U\setminus K_0}$ with
+\[
+ s\in(\sup_H u,0)\setminus\{\gamma_p:p\in P\}.
+\]
+The component of $\{u<s\}$ containing $H$ has compact closure in $U$
+and has $u-s$ as a pluriharmonic defining function near its boundary.
+The choice of $s$ makes this boundary disjoint from
+$E=\pi^{-1}(Y_{\rm sing})$.
+
+Lemma~\ref{lem:surface-annuli} now gives a smooth psh exhaustion $v$
+of $X$ that is pluriharmonic near $E$. On $Y_{\rm reg}$ put
+$\psi=v\circ\pi^{-1}$. Near each $p\in Y_{\rm sing}$, put
+$\psi=\operatorname{Re}g_p$ as in Lemma~\ref{lem:surface-fiber-descent}.
+These functions agree on overlaps since they all pull back to $v$.
+Each $g_p$ extends holomorphically in a local ambient embedding, so $\psi$ is smooth and psh. Moreover, $\{\psi\le t\}=\pi(\{v\le t\})$
+is compact for every $t\in\R$. Its pullback to every proper resolution
+is again a smooth psh exhaustion.
 \end{proof}
 
-\begin{remark}
-\label{rem:surface-without-continuity}
-Theorem~\ref{thm:surface-introduction} is immediately followed by Corollaries~\ref{cor:normal-divisor-regularization}
-and~\ref{cor:quasiprojective-regularization}.
-Normality here cannot simply be omitted, even when the exhaustion
-is continuous. Proposition~\ref{prop:cuspidal-counterexample}
-below constructs a reduced irreducible projective surface
-and an effective Cartier divisor whose complement admits a
-continuous psh exhaustion, but on which every real-valued
-ambient $C^1$ psh function is constant.
-\end{remark}
+Recall that a reduced complex space $Y$ is \emph{weakly normal} if,
+for every open $U\subset Y$, a continuous function $U\to\C$ that is
+holomorphic on $U\cap Y_{\rm reg}$ is holomorphic on $U$
+\cite[p.~27]{LeahyVitulli1981}.
 
-\begin{proposition}[A cuspidal counterexample]
-\label{prop:cuspidal-counterexample}
-There exist a reduced irreducible projective surface $S$ and an
-effective Cartier divisor $D\subset S$ such that
-$X=S\setminus D$ admits a continuous psh exhaustion, whereas every
-real-valued $C^1$ psh function on $X$ is constant.
+\begin{proposition}\label{prop:weak-normal-surfaces}
+The implications \textup{(ii)}$\Rightarrow$\textup{(i)} and
+\textup{(i)}$\Rightarrow$\textup{(iii)} of
+Theorem~\ref{thm:surface-introduction} can each fail on an irreducible
+weakly normal surface with ordinary double crossings.
 \end{proposition}
 
 \begin{proof}
-Let
+Let $B$ be a rational projective cubic with one node $p$. Its
+normalization $\nu:\PP^1\to B$ has $\nu^{-1}(p)=\{a,b\}$. For
+$\lambda\in\C^*$ let $L_\lambda$ be the line bundle on $B$ obtained
+from the trivial bundle on $\PP^1$ by identifying $(a,w)$ with
+$(b,\lambda w)$ \cite[\S1.1.4]{Caporaso2009}. The induced map
 \[
- C=\{[x:y:z]\in\PP^2:y^2z=x^3\}
+ q_\lambda:\PP^1\times\C\longrightarrow Y_\lambda=\Tot(L_\lambda)
 \]
-be the projective cuspidal cubic. Its normalization is
-\[
- \nu:\PP^1\longrightarrow C,\qquad
- \nu([T:R])=[T^2R:T^3:R^3].
-\]
-Writing $t=T/R$ on the affine chart $R\ne0$, we have
-\[
- \nu(t)=[t^2:t^3:1].
-\]
-The cusp is $p=\nu(0)=[0:0:1]$, and
-$\nu(\infty)=[0:1:0]$. The map $\nu$ is bijective.
-Since $\PP^1$ is compact and $C$ is Hausdorff, it is a
-homeomorphism.
+is finite and biholomorphic off the fiber over $p$. Thus it is a
+resolution, and $|w|^2$ is a smooth psh exhaustion of its source.
 
-Set
-\[
- U=C\setminus\{\nu(-1),\nu(\infty)\},\qquad
- V=C\setminus\{p\}.
-\]
-These are Zariski-open sets covering $C$. On $U\cap V$, the
-function $t=y/x$ is regular and $1+t$ is invertible.
-We define an algebraic line bundle $L$ on $C$ by gluing
-$U\times\C_\zeta$ and $V\times\C_w$ through
-\begin{equation}\label{eq:cusp-bundle-gluing}
- w=(1+t)\zeta.
-\end{equation}
+The image $Y_\lambda$ is irreducible. Near the fiber over $p$ a
+bundle chart gives $Y_\lambda=\{xy=0\}$ in coordinates $(x,y,w)$.
+If $h$ is continuous and holomorphic on the regular locus, its
+restrictions to the two branches extend across $\{x=y=0\}$ by the
+removable singularity theorem. The extensions $h_1(x,w)$ and $h_2(y,w)$
+agree on this line by continuity. Hence
+$h_1(x,w)+h_2(y,w)-h_1(0,w)$ is a holomorphic extension of $h$ to
+the ambient chart. This proves weak normality.
 
-The pullback $\nu^*L$ is trivial. Indeed, on $\nu^{-1}(U)$ the
-factor $1+t$ is regular and nowhere zero, so the coordinate
-$w=(1+t)\zeta$ agrees on the overlap with the fiber coordinate
-$w$ over $\nu^{-1}(V)$. Thus $w$ is a global fiber coordinate
-on $\nu^*L$, giving
-\[
- \Tot(\nu^*L)\simeq\PP^1\times\C.
-\]
-Put $X=\Tot(L)$ and denote the natural holomorphic map by
-\[
- q:\PP^1\times\C\longrightarrow X.
-\]
-Over $U$, it is given by
-\[
- q(t,w)=\left(\nu(t),\frac{w}{1+t}\right).
-\]
-In local bundle trivializations, $q$ is the product of $\nu$
-with the identity on the fiber. Hence $q$ is a homeomorphism.
+For $\lambda=2$, suppose $Y_2$ admits a psh exhaustion $\rho$.
+By the maximum principle its pullback is constant on each
+$\PP^1\times\{w\}$. Write $\rho(q_2(z,w))=f(w)$. The identification
+$q_2(a,w)=q_2(b,2w)$ gives $f(2w)=f(w)$. Fix $z\notin\{a,b\}$.
+The points $q_2(z,2^n)$ escape every compact subset of the closed
+fiber over $\nu(z)$, but $\rho(q_2(z,2^n))=f(1)$ for all $n$.
+This contradicts exhaustion, so \textup{(ii)} does not imply \textup{(i)}.
 
-For completeness, $L$ is nontrivial. A global holomorphic section
-of $L$ pulls back to a holomorphic function on $\PP^1$ in the
-coordinate $w$, and is therefore a constant $c$. Its expression
-near the cusp in the coordinate $\zeta$ would satisfy
-\[
- \zeta(\nu(t))=\frac{c}{1+t}.
-\]
-Every holomorphic germ on $C$ at $p$ is the restriction of a
-holomorphic germ $H(x,y)$, so its pullback $H(t^2,t^3)$ has
-derivative zero at $t=0$. The derivative of $c/(1+t)$ there is
-$-c$. Consequently $c=0$, and $L$ has no nonzero global
-holomorphic section. In particular, it is not trivial.
-
-Define $\rho:X\to[0,+\infty)$ by
-\begin{equation}\label{eq:cusp-exhaustion}
- \rho(q(t,w))=|w|^2.
-\end{equation}
-Since $q$ is a homeomorphism, $\rho$ is well-defined and
-continuous. For $a\ge0$,
-\[
- \{\rho\le a\}
- =
- q\bigl(\PP^1\times\{w\in\C:|w|^2\le a\}\bigr)
-\]
-is compact, while the sublevel is empty for $a<0$.
-Thus $\rho$ is an exhaustion.
-
-We verify plurisubharmonicity directly by lifting holomorphic
-discs. Away from the fiber over $p$, the map $q$ is
-biholomorphic, so there is nothing to prove. Near that fiber,
-use the affine cusp coordinates and the local trivialization
-of $L$ over $U$. A holomorphic disc has the form
-\[
- h(\lambda)=(a(\lambda),b(\lambda),\eta(\lambda)),
- \qquad b(\lambda)^2=a(\lambda)^3.
-\]
-If $a\equiv0$, then $b\equiv0$, and we set $\tau\equiv0$.
-Otherwise, on the complement of the isolated zeros of $a$, put
-\[
- \tau=\frac{b}{a}.
-\]
-The relation $b^2=a^3$ gives $\tau^2=a$. In particular,
-$\tau$ is bounded near each zero of $a$, so it extends
-holomorphically across those zeros. We then have
-\[
- a=\tau^2,\qquad b=\tau^3.
-\]
-Therefore
-\[
- \widetilde h(\lambda)
- =
- \bigl(\tau(\lambda),(1+\tau(\lambda))\eta(\lambda)\bigr)
-\]
-is a local holomorphic lift of $h$ through $q$. It follows that
-\[
- \rho\circ h
- =
- \bigl|(1+\tau)\eta\bigr|^2
-\]
-is subharmonic. This also applies to discs contained in the
-singular fiber. Hence $\rho$ is psh on $X$.
-
-Now let $u$ be a real-valued ambient $C^1$ psh function on $X$.
-Its pullback $u\circ q$ is psh on $\PP^1\times\C$.
-For each fixed $w$, its restriction to the compact Riemann
-surface $\PP^1\times\{w\}$ is constant by the maximum principle.
-Consequently,
-\[
- u\circ q(t,w)=f(w)
-\]
-for a function $f:\C\to\R$. Fixing a base point different from
-the cusp shows that $f$ is $C^1$.
-
-Fix $\zeta_0\in\C$. Near the point $(p,\zeta_0)$, the space $X$
-is embedded as
-\[
- \{(x,y,\zeta)\in\C^3:y^2=x^3\}.
-\]
-Let $H$ be a real $C^1$ ambient extension of $u$ near that
-point. By \eqref{eq:cusp-bundle-gluing},
-\[
- H(t^2,t^3,\zeta_0)=f((1+t)\zeta_0)
-\]
-for $t$ sufficiently small. For any $h\in\C$, substitute
-$t=sh$ with $s\in\R$ and differentiate at $s=0$.
-The derivatives of $t^2$ and $t^3$ vanish there, giving
-\[
- 0=df_{\zeta_0}(\zeta_0h)
- \qquad(h\in\C),
-\]
-where $df$ denotes the real differential.
-If $\zeta_0\ne0$, the vectors $\zeta_0h$ range over all of
-$\C$, so $df_{\zeta_0}=0$. Thus $f$ is constant on the connected
-set $\C^*$, and continuity gives the same value at $0$.
-Since $q$ is surjective, $u$ is constant on $X$.
-
-Finally, take the fiberwise projective completion
-\[
- S=\PP_C(\OO_C\oplus L),
-\]
-using the convention that $\PP$ parametrizes one-dimensional
-subspaces. The map $v\mapsto\operatorname{span}(1,v)$ identifies
-$X=\Tot(L)$ with the complement of the infinity section
-\[
- D=\PP_C(L)\subset S.
-\]
-The surface $S$ is reduced, irreducible, and projective, and
-$D$ is an effective Cartier divisor: in a local trivialization
-near infinity it is defined by the vanishing of the reciprocal
-fiber coordinate. Therefore $X=S\setminus D$ has the required
-properties. Its singular locus is the noncompact fiber over
-the cusp.
+For $\lambda=1$ we have $Y_1=B\times\C$, with smooth psh exhaustion
+$|w|^2$. If $\psi$ satisfied \textup{(iii)}, then its restriction
+to the closed singular line $\{p\}\times\C$ would be a harmonic
+exhaustion of $\C$. Such a function attains its minimum and hence
+is constant. Thus \textup{(i)} does not imply \textup{(iii)}.
 \end{proof}
 
-\begin{corollary}\label{cor:square-zero-continuous-collar}
-Let $C\subset S$ be a smooth connected square-zero curve in a compact
-K\"ahler surface. A continuous divergent psh collar at $C$ implies
-a smooth psh exhaustion of $S\setminus C$. If the complement is not
-a modification of a Stein space, $\OO_S(C)$ is unitary flat near $C$,
-and $C$ has a pluriharmonic divergent collar.
-\end{corollary}
-\begin{proof}
-Let $\Phi$ be the collar, choose a neighborhood $W$ of $C$ such that
-$\Phi$ is defined near $\overline W\setminus C$,
-and take $M>\sup_{\partial W}\Phi$. Set
-\[
- \rho(x)=
- \begin{cases}\max\{\Phi(x),M\},&x\in W\setminus C,\\
- M,&x\notin W.
- \end{cases}
-\]
-The formulas agree near $\partial W$, and divergence at $C$ makes
-$\rho$ a continuous psh exhaustion. In
-Theorem~\ref{thm:divisor-regularization}, the single-component kernel
-generator can be chosen to be $1$, so $A=C$.
-\end{proof}
+\begin{remark}[Compact singular locus]\label{rem:compact-singular-surfaces}
+Let $Y$ be a connected reduced complex surface of pure dimension two
+with compact singular locus $K$. Then conditions \textup{(i)}--\textup{(iii)}
+of Theorem~\ref{thm:surface-introduction} are equivalent, and the exhaustion
+in \textup{(iii)} can be chosen constant near $K$.
+
+It suffices to prove \textup{(ii)}$\Rightarrow$\textup{(iii)}.
+Factor the resolution in \textup{(ii)} through the normalization
+$\nu:Y^\nu\to Y$. If $Y$ is reducible, each irreducible component meets
+another component and therefore meets $K$. Local finiteness of the
+components and compactness of $K$ imply that there are only finitely
+many. On each component of $Y^\nu$ the induced resolution admits a
+psh exhaustion. Theorem~\ref{thm:surface-introduction} therefore gives
+a smooth psh exhaustion $\varphi$ on their finite disjoint union.
+
+Since $\nu$ is finite, $\nu^{-1}(K)$ is compact. Choose $c$ such
+that $\nu^{-1}(K)\subset\{\varphi<c\}$ and a smooth convex
+nondecreasing $\chi:\R\to\R$ with $\chi|_{(-\infty,c]}=0$ and
+$\chi(t)\to+\infty$ as $t\to+\infty$. The set
+$V=Y\setminus\nu(\{\varphi\ge c\})$ is an open neighborhood of $K$.
+Now $\chi\circ\varphi=0$ on $\nu^{-1}(V)$ and $\nu$ is biholomorphic
+over $Y\setminus K$. Thus $\chi\circ\varphi=\psi\circ\nu$ for a
+smooth psh function $\psi$ that vanishes on $V$. As in
+Proposition~\ref{prop:compact-modification}, each sublevel
+$\{\psi\le t\}=\nu(\{\chi\circ\varphi\le t\})$ is compact.
+\end{remark}
 
 \section{Holomorphic convexity over Stein spaces}
 \label{sec:curve-fibers}
@@ -3480,7 +2587,11 @@ Then $X$ is holomorphically convex.
 \end{lemma}
 
 \begin{proof}
-Take the relative Remmert reductions \cite{KnorrSchneider1971}
+
+By the relative Remmert reduction theorem of
+Knorr--Schneider \cite{KnorrSchneider1971}
+(see also \cite[Theorem~3]{ColtoiuDiederichJoita2013}),
+we obtain factorizations
 \[
  X_n\xrightarrow{q_n}Y_n\xrightarrow{g_n}S.
 \]
@@ -3698,9 +2809,10 @@ Lemma~\ref{lem:sublevel-descent} proves the theorem.
 
 The theorem imposes no purity assumption and permits arbitrary
 discontinuities and the value $-\infty$ in the given exhaustion.
-When $X$ is finite-dimensional,
-Remark~\ref{rem:holomorphic-convexity-weak-completeness} also
-gives a smooth psh exhaustion.
+When $X$ is finite-dimensional, let $r:X\to Z$ be its Remmert
+reduction. By \cite[Theorem~5]{Narasimhan1960}, the Stein space $Z$
+admits a proper holomorphic map $G:Z\to\C^N$. Then $\|G\circ r\|^2$
+is a smooth psh exhaustion of $X$.
 The proof constructs continuous psh exhaustions only on the
 auxiliary neighborhoods of Lemma~\ref{lem:fiber-neighborhood};
 it does not assert that $1/(\lambda-\rho)$ exhausts
@@ -3902,7 +3014,7 @@ the maximal connected unions in the statement.
 
 % Alphabetic bibliography, formatted with BibTeX alpha.bst.
 \newcommand{\etalchar}[1]{$^{#1}$}
-\begin{thebibliography}{CLPT18}
+\begin{thebibliography}{99}
 
 %\bibitem[Bar99]{Barlet1999}
 %D.~Barlet.
@@ -3910,10 +3022,28 @@ the maximal connected unions in the statement.
 %\newblock In M.~Schneider and Y.-T. Siu, editors, {\em Several Complex Variables}, volume~37 of {\em MSRI Publications}, pages 25--42. Cambridge University Press, 1999.
 %\newblock \url{https://library.slmath.org/books/Book37/files/barlet.pdf}.
 
-\bibitem[Bar15]{Barlet2015}
+\bibitem{Barlet2015}
 D.~Barlet.
 \newblock Some examples due to {H.~Hironaka}, 2015.
 \newblock Preprint, \href{https://arxiv.org/abs/1501.01129}{arXiv:1501.01129v2}, Section~6.
+
+\bibitem{BlockiKolodziej2007}
+Z.~B{\l}ocki and S.~Ko{\l}odziej.
+\newblock On regularization of plurisubharmonic functions on manifolds.
+\newblock \emph{Proc. Amer. Math. Soc.}, 135(7):2089--2093, 2007.
+\newblock \href{https://doi.org/10.1090/S0002-9939-07-08858-2}{doi:\nolinkurl{10.1090/S0002-9939-07-08858-2}}.
+
+\bibitem{Buchdahl1999}
+N.~Buchdahl.
+\newblock On compact {K\"ahler} surfaces.
+\newblock \emph{Ann. Inst. Fourier (Grenoble)}, 49(1):287--302, 1999.
+\newblock \href{https://doi.org/10.5802/aif.1674}{doi:\nolinkurl{10.5802/aif.1674}}.
+
+\bibitem{Caporaso2009}
+L.~Caporaso.
+\newblock Geometry of the theta divisor of a compactified jacobian.
+\newblock \emph{J. Eur. Math. Soc.}, 11(6):1385--1427, 2009.
+\newblock \href{https://doi.org/10.4171/JEMS/185}{doi:\nolinkurl{10.4171/JEMS/185}}.
 
 %\bibitem[BM98]{BarletMagnusson1998}
 %D.~Barlet and J.~Magn\'usson.
@@ -3945,15 +3075,15 @@ D.~Barlet.
 %\newblock {\em Ann. Sci. \'Ecole Norm. Sup. (4)}, 51(6):1457--1506, 2018.
 %\newblock \href{https://doi.org/10.24033/asens.2379}{doi:\nolinkurl{10.24033/asens.2379}}. \href{https://arxiv.org/abs/1512.06623}{Author preprint, Theorems~1.3, 2.5, 4.4 and Proposition~2.7}.
 
-%\bibitem[CDJ13]{ColtoiuDiederichJoita2013}
-%M.~Col\c{t}oiu, K.~Diederich, and C.~Joi\c{t}a.
-%\newblock On complex spaces with prescribed singularities.
-%\newblock {\em Math. Res. Lett.}, 20(5):857--868, 2013.
-%\newblock
-%\href{https://doi.org/10.4310/MRL.2013.v20.n5.a4}
-%{doi:\nolinkurl{10.4310/MRL.2013.v20.n5.a4}}.
+\bibitem{ColtoiuDiederichJoita2013}
+M.~Col\c{t}oiu, K.~Diederich, and C.~Joi\c{t}a.
+\newblock On complex spaces with prescribed singularities.
+\newblock {\em Math. Res. Lett.}, 20(5):857--868, 2013.
+\newblock
+\href{https://doi.org/10.4310/MRL.2013.v20.n5.a4}
+{doi:\nolinkurl{10.4310/MRL.2013.v20.n5.a4}}.
 
-\bibitem[Dem82a]{DemaillyL2}
+\bibitem{DemaillyL2}
 J.-P. Demailly.
 \newblock Estimations $L^2$ pour l'op\'erateur $\barp$ d'un fibr\'e
 vectoriel holomorphe semi-positif au-dessus d'une vari\'et\'e
@@ -3961,18 +3091,18 @@ k\"ahl\'erienne compl\`ete.
 \newblock \emph{Ann. Sci. \'Ecole Norm. Sup. (4)}, 15(3):457--511, 1982.
 \newblock \href{https://doi.org/10.24033/asens.1434}{doi:\nolinkurl{10.24033/asens.1434}}.
 
-\bibitem[Dem82b]{Demailly1982}
+\bibitem{Demailly1982}
 J.-P. Demailly.
 \newblock \emph{Sur diff\'erents aspects de la positivit\'e en analyse complexe}.
 \newblock Th\`ese de doctorat d'\'Etat, Universit\'e Pierre et Marie Curie
 (Paris~VI), 1982.
 \newblock \href{https://www-fourier.ujf-grenoble.fr/~demailly/manuscripts/these_etat_intro.pdf}{Thesis introduction}.
 
-\bibitem[DNS22]{DNS22}
-T.-C. Dinh, V.-A. Nguy\^en, and N.~Sibony.
-\newblock Unique ergodicity for foliations on compact {K\"ahler} surfaces.
-\newblock {\em Duke Math. J.}, 171(13):2627--2698, 2022.
-\newblock \href{https://doi.org/10.1215/00127094-2022-0044}{doi:\nolinkurl{10.1215/00127094-2022-0044}}. \href{https://arxiv.org/abs/1811.07450v2}{Author version with the cited equation numbers and Appendix~B}.
+\bibitem{Demailly1992Surface}
+J.-P. Demailly, \emph{Regularization of closed positive currents and intersection theory}, J. Algebraic Geom. \textbf{1} (1992), 361--409.
+
+\bibitem{DinhLawrence2003Surface}
+T.-C. Dinh and M. G. Lawrence, \emph{Polynomial hulls and positive currents}, Ann. Fac. Sci. Toulouse Math. (6) \textbf{12} (2003), 317--334.
 
 %\bibitem[Eno81]{Enoki}
 %I.~Enoki.
@@ -3980,7 +3110,7 @@ T.-C. Dinh, V.-A. Nguy\^en, and N.~Sibony.
 %\newblock {\em Tohoku Math. J. (2)}, 33(4):453--492, 1981.
 %\newblock \href{https://doi.org/10.2748/tmj/1178229349}{doi:\nolinkurl{10.2748/tmj/1178229349}}. \href{https://www.jstage.jst.go.jp/article/tmj1949/33/4/33_4_453/_pdf/-char/en}{Original article, pp.~453--454}.
 
-\bibitem[FT18]{FilipTosatti2018}
+\bibitem{FilipTosatti2018}
 S.~Filip and V.~Tosatti.
 \newblock Smooth and rough positive currents.
 \newblock {\em Annales de l'Institut Fourier}, 68(7):2981--2999, 2018.
@@ -3992,18 +3122,12 @@ S.~Filip and V.~Tosatti.
 %\newblock {\em Tohoku Math. J. (2)}, 57(3):395--426, 2005.
 %\newblock \href{https://doi.org/10.2748/tmj/1128703004}{doi:\nolinkurl{10.2748/tmj/1128703004}}. \href{https://www.kurims.kyoto-u.ac.jp/preprint/file/RIMS1431.pdf}{Author preprint, Section~2 and Lemma~2.1}.
 
-\bibitem[GS21]{GrafSchwald2021}
-P.~Graf and M.~Schwald.
-\newblock The {Kodaira} problem for {K\"ahler} spaces with vanishing
-first {Chern} class.
-\newblock {\em Forum Math. Sigma}, 9:e24, 2021.
-\newblock
-\href{https://doi.org/10.1017/fms.2021.18}
-{doi:\nolinkurl{10.1017/fms.2021.18}}.
-\href{https://arxiv.org/abs/2001.06339v2}
-{Author version, \S2, Theorem~2.4 and the preceding discussion}.
+\bibitem{FornaessStensones1987}
+J.~E. Forn\ae ss and B.~Stens\o nes.
+\newblock \emph{Lectures on Counterexamples in Several Complex Variables}.
+\newblock Mathematical Notes, vol.~33, Princeton University Press, Princeton, NJ, 1987.
 
-\bibitem[Gra62]{Grauert1962}
+\bibitem{Grauert1962}
 Hans Grauert.
 \newblock {{\"U}ber Modifikationen und exzeptionelle analytische Mengen}.
 \newblock {\em Mathematische Annalen}, 146(4):331--368, 1962.
@@ -4017,7 +3141,7 @@ Hans Grauert.
 %\newblock \href{https://doi.org/10.1016/S0012-9593(98)80105-5}
 %{doi:\nolinkurl{10.1016/S0012-9593(98)80105-5}}.
 
-\bibitem[KS71]{KnorrSchneider1971}
+\bibitem{KnorrSchneider1971}
 K.~Knorr and M.~Schneider.
 \newblock Relativexzeptionelle analytische Mengen.
 \newblock {\em Math. Ann.}, 193:238--254, 1971.
@@ -4033,7 +3157,7 @@ K.~Knorr and M.~Schneider.
 %\href{https://doi.org/10.2307/1969881}
 %{doi:\nolinkurl{10.2307/1969881}}.
 
-\bibitem[Koi21]{Koike2021}
+\bibitem{Koike2021}
 Takayuki Koike.
 \newblock Linearization of transition functions of a semi-positive line bundle along a certain submanifold.
 \newblock {\em Annales de l'Institut Fourier}, 71(5):2237--2271, 2021.
@@ -4045,33 +3169,39 @@ Takayuki Koike.
 %\newblock {\em Publ. Res. Inst. Math. Sci.}, 61(1):139--152, 2025.
 %\newblock \href{https://doi.org/10.4171/PRIMS/61-1-3}{doi:\nolinkurl{10.4171/PRIMS/61-1-3}}.
 
-\bibitem[MS20]{MongodiSlodkowski2020}
-S.~Mongodi and Z.~S{\l}odkowski.
-\newblock Domains with a continuous exhaustion in weakly complete surfaces.
-\newblock {\em Math. Z.}, 296(3--4):1011--1019, 2020.
-\newblock \href{https://doi.org/10.1007/s00209-020-02466-z}{doi:\nolinkurl{10.1007/s00209-020-02466-z}}. \href{https://arxiv.org/abs/1904.03497}{arXiv:1904.03497}.
+\bibitem{LeahyVitulli1981}
+J.~V. Leahy and M.~A. Vitulli.
+\newblock Seminormal rings and weakly normal varieties.
+\newblock \emph{Nagoya Math. J.}, 82:27--56, 1981.
+\newblock \href{https://doi.org/10.1017/S0027763000019279}{doi:\nolinkurl{10.1017/S0027763000019279}}.
 
-\bibitem[Nar60]{Narasimhan1960}
+\bibitem{MongodiSlodkowskiTomassini2018}
+S.~Mongodi, Z.~S{\l}odkowski, and G.~Tomassini.
+\newblock Weakly complete complex surfaces.
+\newblock \emph{Indiana Univ. Math. J.}, 67(2):899--935, 2018.
+\newblock \href{https://doi.org/10.1512/iumj.2018.67.6306}{doi:\nolinkurl{10.1512/iumj.2018.67.6306}}.
+
+\bibitem{Narasimhan1960}
 R.~Narasimhan.
 \newblock Imbedding of holomorphically complete complex spaces.
 \newblock {\em American Journal of Mathematics},
 82(4):917--934, 1960.
 \newblock \url{https://doi.org/10.2307/2372949}.
 
-\bibitem[Nar62]{Narasimhan1962}
+\bibitem{Narasimhan1962}
 R.~Narasimhan.
 \newblock A note on {Stein} spaces and their normalisations.
 \newblock {\em Ann. Scuola Norm. Sup. Pisa Cl. Sci. (3)},
 16(4):327--333, 1962.
 \newblock \url{https://www.numdam.org/item/ASNSP_1962_3_16_4_327_0/}.
 
-\bibitem[Ohs81]{Ohsawa1981}
+\bibitem{Ohsawa1981}
 T.~Ohsawa.
 \newblock Weakly 1-complete manifold and {Levi} problem.
 \newblock {\em Publ. Res. Inst. Math. Sci.}, 17(1):153--164, 1981.
 \newblock \href{https://doi.org/10.2977/PRIMS/1195186709}{doi:\nolinkurl{10.2977/PRIMS/1195186709}}.
 
-\bibitem[Ohs21]{Ohsawa2021}
+\bibitem{Ohsawa2021}
 T.~Ohsawa.
 \newblock {Nishino's} rigidity, locally pseudoconvex maps, and holomorphic motions.
 \newblock {\em RIMS K\^oky\^uroku}, 2175:27--46, 2021.
@@ -4086,7 +3216,10 @@ T.~Ohsawa.
 %\href{https://doi.org/10.1007/s11512-015-0212-4}
 %{doi:10.1007/s11512-015-0212-4}.
 
-\bibitem[Siu76]{Siu1976}
+\bibitem{Siu1974Surface}
+Y.-T. Siu, \emph{Analyticity of sets associated to Lelong numbers and the extension of closed positive currents}, Invent. Math. \textbf{27} (1974), 53--156.
+
+\bibitem{Siu1976}
 Y.-T. Siu.
 \newblock Every Stein subvariety admits a Stein neighborhood.
 \newblock {\em Invent. Math.}, 38(1):89--100, 1976.
@@ -4094,7 +3227,7 @@ Y.-T. Siu.
 \href{https://doi.org/10.1007/BF01390170}
 {doi:\nolinkurl{10.1007/BF01390170}}.
 
-\bibitem[Sta]{StacksHironaka}
+\bibitem{StacksHironaka}
 {The Stacks Project Authors}.
 \newblock The {Stacks} project.
 \newblock Lemma~110.67.1, Tag~08J1, ``Being projective is not local on the base.'' \url{https://stacks.math.columbia.edu/tag/08J1}.
@@ -4112,37 +3245,37 @@ Y.-T. Siu.
 %\newblock \href{https://doi.org/10.1007/s00208-006-0770-7}
 %{doi:\nolinkurl{10.1007/s00208-006-0770-7}}.
 
-\bibitem[V{\^\i}j22a]{Vajaitu2022}
+\bibitem{Vajaitu2022}
 V.~V{\^\i}j{\^\i}itu.
 \newblock Holomorphic convexity and pseudoconvex surfaces.
 \newblock {\em Ann. Sc. Norm. Super. Pisa Cl. Sci. (5)}, 23(4):1659--1678, 2022.
 \newblock \href{https://doi.org/10.2422/2036-2145.202011_018}{doi:\nolinkurl{10.2422/2036-2145.202011_018}}. \url{https://journals.sns.it/index.php/annaliscienze/article/view/5700}.
 
-\bibitem[V{\^\i}j22b]{VijituForum2022}
+\bibitem{VijituForum2022}
 V.~V{\^\i}j{\^\i}itu.
 \newblock Holomorphic convexity of pseudoconvex spaces in terms of the rank of structural sheaf.
 \newblock {\em Forum Math.}, 34(2):455--468, 2022.
 \newblock \href{https://doi.org/10.1515/forum-2021-0262}{doi:\nolinkurl{10.1515/forum-2021-0262}}.
 
-\bibitem[Wak80]{Wakabayashi1980}
+\bibitem{Wakabayashi1980}
 I.~Wakabayashi, editor.
 \newblock Collected problems around several complex variables (in Japanese).
 \newblock {\em Sugaku}, 32(2):161--187, 1980.
 \newblock \href{https://doi.org/10.11429/sugaku1947.32.161}{doi:\nolinkurl{10.11429/sugaku1947.32.161}}.
 \newblock S.~Nakano's contribution: Section~I.1, Problem~1, p.~162.
 
-\bibitem[W{\l}o05]{Wlodarczyk05}
-J.~W{\l}odarczyk.
-\newblock Simple {Hironaka} resolution in characteristic zero.
-\newblock {\em J. Amer. Math. Soc.}, 18(4):779--822, 2005.
-\newblock \href{https://doi.org/10.1090/S0894-0347-05-00493-5}{doi:\nolinkurl{10.1090/S0894-0347-05-00493-5}}. Author version: \href{https://arxiv.org/abs/math/0401401}{arXiv:math/0401401}.
+\bibitem{Weber2025}
+B.~Weber.
+\newblock Pseudoconvex submanifolds in {K\"ahler} 4-manifolds.
+\newblock \emph{Commun. Contemp. Math.}, vol.~27, no.~3, article~2450014, 2025.
+\newblock \href{https://doi.org/10.1142/S0219199724500147}{doi:\nolinkurl{10.1142/S0219199724500147}}.
 
-\bibitem[Wu26]{Wu2026}
+\bibitem{Wu2026}
 X.~Wu.
 \newblock Generalized {Ueda} obstruction classes and applications to non-semi-positivity of line bundles, 2026.
 \newblock Preprint, \href{https://arxiv.org/abs/2606.22821v1}{arXiv:2606.22821v1}.
 
-\bibitem[Zha25]{Zhang2025}
+\bibitem{Zhang2025}
 Yangyang Zhang.
 \newblock On the non-semipositivity of a nef and big line bundle on {Grauert's} example, 2025.
 \newblock \href{https://arxiv.org/abs/2512.23446v1}{arXiv:2512.23446v1}, submitted 29 December 2025.

@@ -1,0 +1,328 @@
+﻿Name,Source,Line,Module relevance,Axioms (excludes hypotheses)
+ChenXiao.Annulus.convex,ChenXiao/Annulus.lean,33,3.3–3.5,
+ChenXiao.Annulus.persists,ChenXiao/Annulus.lean,46,3.3–3.5,
+ChenXiao.Annulus.Charts.escape,ChenXiao/Annulus.lean,86,3.3–3.5,
+ChenXiao.Annulus.Charts.levels,ChenXiao/Annulus.lean,93,3.3–3.5,
+ChenXiao.Boundary.subMono,ChenXiao/Boundary.lean,17,5.1; 5.3–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Boundary.Barrier.control,ChenXiao/Boundary.lean,45,5.1; 5.3–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Boundary.Mean.gap,ChenXiao/Boundary.lean,77,5.1; 5.3–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Boundary.WeakLimit.pass,ChenXiao/Boundary.lean,114,5.1; 5.3–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Boundary.Chart.control,ChenXiao/Boundary.lean,152,5.1; 5.3–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Boundary.Chart.decay,ChenXiao/Boundary.lean,170,5.1; 5.3–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Boundary.finiteIndex,ChenXiao/Boundary.lean,187,5.1; 5.3–5.4,"Quot.sound, propext"
+ChenXiao.Boundary.CompactBoundary.uniform,ChenXiao/Boundary.lean,200,5.1; 5.3–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Boundary.uniformBoundary,ChenXiao/Boundary.lean,222,5.1; 5.3–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Boundary.compactAway,ChenXiao/Boundary.lean,250,5.1; 5.3–5.4,"Quot.sound, propext"
+ChenXiao.Boundary.admissibleBoundary,ChenXiao/Boundary.lean,307,5.1; 5.3–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Boundary.crossingExtension,ChenXiao/Boundary.lean,334,5.1; 5.3–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Boundary.weakNormalCrossing,ChenXiao/Boundary.lean,354,5.1; 5.3–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Bundle.goodOn_congr,ChenXiao/Bundle.lean,60,3.1–3.7,Quot.sound
+ChenXiao.Bundle.finiteBound,ChenXiao/Bundle.lean,77,3.1–3.7,propext
+ChenXiao.Bundle.comparison_exhausts,ChenXiao/Bundle.lean,131,3.1–3.7,propext
+ChenXiao.Bundle.chart_agreement,ChenXiao/Bundle.lean,174,3.1–3.7,
+ChenXiao.Bundle.glue_norm,ChenXiao/Bundle.lean,182,3.1–3.7,"Classical.choice, Quot.sound"
+ChenXiao.Bundle.add_psh,ChenXiao/Bundle.lean,205,3.1–3.7,
+ChenXiao.Bundle.exp_psh,ChenXiao/Bundle.lean,213,3.1–3.7,
+ChenXiao.Bundle.norm_good,ChenXiao/Bundle.lean,247,3.1–3.7,
+ChenXiao.Bundle.squaredNorm,ChenXiao/Bundle.lean,261,3.1–3.7,propext
+ChenXiao.Bundle.line,ChenXiao/Bundle.lean,274,3.1–3.7,propext
+ChenXiao.Bundle.orbit_invariant,ChenXiao/Bundle.lean,303,3.1–3.7,Quot.sound
+ChenXiao.Bundle.below_somewhere,ChenXiao/Bundle.lean,313,3.1–3.7,"Classical.choice, Quot.sound, propext"
+ChenXiao.Bundle.orbit_exhausts,ChenXiao/Bundle.lean,329,3.1–3.7,"Classical.choice, Quot.sound, propext"
+ChenXiao.Bundle.orbit_submean,ChenXiao/Bundle.lean,342,3.1–3.7,
+ChenXiao.Bundle.uniform_bound,ChenXiao/Bundle.lean,363,3.1–3.7,
+ChenXiao.Bundle.orbit_continuous,ChenXiao/Bundle.lean,376,3.1–3.7,
+ChenXiao.Bundle.derivative_estimate,ChenXiao/Bundle.lean,393,3.1–3.7,
+ChenXiao.Bundle.taylor_limit,ChenXiao/Bundle.lean,403,3.1–3.7,
+ChenXiao.Bundle.orbit_upper,ChenXiao/Bundle.lean,444,3.1–3.7,
+ChenXiao.Bundle.averagedFamily,ChenXiao/Bundle.lean,458,3.1–3.7,"Classical.choice, Quot.sound, propext"
+ChenXiao.Bundle.pull_exhausts,ChenXiao/Bundle.lean,478,3.1–3.7,
+ChenXiao.Bundle.pull_has,ChenXiao/Bundle.lean,484,3.1–3.7,
+ChenXiao.Bundle.cutoff_not_analytic,ChenXiao/Bundle.lean,516,3.1–3.7,
+ChenXiao.Bundle.lift_inverse,ChenXiao/Bundle.lean,529,3.1–3.7,
+ChenXiao.Bundle.choose_level,ChenXiao/Bundle.lean,534,3.1–3.7,
+ChenXiao.Bundle.flatten_away,ChenXiao/Bundle.lean,545,3.1–3.7,"Classical.choice, Quot.sound, propext"
+ChenXiao.Bundle.flatten_on_neighborhood,ChenXiao/Bundle.lean,550,3.1–3.7,"Classical.choice, Quot.sound, propext"
+ChenXiao.Bundle.flatten_identity,ChenXiao/Bundle.lean,562,3.1–3.7,"Classical.choice, Quot.sound, propext"
+ChenXiao.Bundle.flatten_good,ChenXiao/Bundle.lean,570,3.1–3.7,"Classical.choice, Quot.sound, propext"
+ChenXiao.Bundle.sublevel_image,ChenXiao/Bundle.lean,582,3.1–3.7,"Classical.choice, Quot.sound, propext"
+ChenXiao.Bundle.flatten_exhausts,ChenXiao/Bundle.lean,597,3.1–3.7,"Classical.choice, Quot.sound, propext"
+ChenXiao.Bundle.vector_reduction,ChenXiao/Bundle.lean,609,3.1–3.7,"Classical.choice, Quot.sound, propext"
+ChenXiao.Bundle.vectorForward,ChenXiao/Bundle.lean,617,3.1–3.7,
+ChenXiao.Bundle.vector,ChenXiao/Bundle.lean,634,3.1–3.7,"Classical.choice, Quot.sound, propext"
+ChenXiao.Bundle.constant_along_chain,ChenXiao/Bundle.lean,645,3.1–3.7,
+ChenXiao.Bundle.graphs_connect,ChenXiao/Bundle.lean,663,3.1–3.7,
+ChenXiao.Bundle.sweep_obstruction,ChenXiao/Bundle.lean,670,3.1–3.7,"Quot.sound, propext"
+ChenXiao.Bundle.restriction_obstruction,ChenXiao/Bundle.lean,684,3.1–3.7,"Quot.sound, propext"
+ChenXiao.theorem13,ChenXiao/Descent.lean,33,1.3; 1.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.FiberGeometry.identify,ChenXiao/Descent.lean,93,1.3; 1.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.FiberGeometry.stages,ChenXiao/Descent.lean,103,1.3; 1.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.theorem14,ChenXiao/Descent.lean,142,1.3; 1.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Analysis.quotientOpen,ChenXiao/Disc.lean,21,1.3; 1.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Analysis.descendPsh,ChenXiao/Disc.lean,45,1.3; 1.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Analysis.Support.propagate,ChenXiao/Disc.lean,78,1.3; 1.4,
+ChenXiao.Analysis.Support.maximum,ChenXiao/Disc.lean,96,1.3; 1.4,
+ChenXiao.Analysis.DiscResolution.equivalence,ChenXiao/Disc.lean,129,1.3; 1.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Analysis.Value.refl,ChenXiao/Exhaustion.lean,37,1; 3–6,
+ChenXiao.Analysis.Value.trans,ChenXiao/Exhaustion.lean,42,1; 3–6,
+ChenXiao.Analysis.Value.le_lt,ChenXiao/Exhaustion.lean,53,1; 3–6,
+ChenXiao.Analysis.Value.le_join,ChenXiao/Exhaustion.lean,69,1; 3–6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Analysis.Value.join_iff,ChenXiao/Exhaustion.lean,84,1; 3–6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Analysis.Value.join_le,ChenXiao/Exhaustion.lean,95,1; 3–6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Analysis.Value.finite_join,ChenXiao/Exhaustion.lean,101,1; 3–6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Analysis.majorant,ChenXiao/Exhaustion.lean,137,1; 3–6,
+ChenXiao.Analysis.const_psh,ChenXiao/Exhaustion.lean,143,1; 3–6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Analysis.max_psh,ChenXiao/Exhaustion.lean,155,1; 3–6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Analysis.truncate,ChenXiao/Exhaustion.lean,170,1; 3–6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Analysis.local_bounds,ChenXiao/Exhaustion.lean,194,1; 3–6,
+ChenXiao.Analysis.closed_iff,ChenXiao/Exhaustion.lean,202,1; 3–6,"Quot.sound, propext"
+ChenXiao.Analysis.pull,ChenXiao/Exhaustion.lean,229,1; 3–6,
+ChenXiao.Analysis.pull_exhaustion,ChenXiao/Exhaustion.lean,235,1; 3–6,
+ChenXiao.Analysis.retract,ChenXiao/Exhaustion.lean,243,1; 3–6,
+ChenXiao.Analysis.surface_exhausts,ChenXiao/Exhaustion.lean,255,1; 3–6,
+ChenXiao.Analysis.surface_has,ChenXiao/Exhaustion.lean,267,1; 3–6,
+ChenXiao.Grauert.intersections,ChenXiao/Grauert.lean,33,2.1–2.6,"Quot.sound, propext"
+ChenXiao.Grauert.positiveAway,ChenXiao/Grauert.lean,47,2.1–2.6,"Quot.sound, propext"
+ChenXiao.Grauert.nefAndPositiveSquare,ChenXiao/Grauert.lean,57,2.1–2.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Grauert.ampleTest,ChenXiao/Grauert.lean,69,2.1–2.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Grauert.traceSplits,ChenXiao/Grauert.lean,139,2.1–2.6,Quot.sound
+ChenXiao.Grauert.sectionsVanish,ChenXiao/Grauert.lean,147,2.1–2.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Grauert.limitSubmean,ChenXiao/Grauert.lean,207,2.1–2.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Grauert.bothSigns,ChenXiao/Grauert.lean,272,2.1–2.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Grauert.holomorphicJet,ChenXiao/Grauert.lean,283,2.1–2.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Grauert.differentiate,ChenXiao/Grauert.lean,344,2.1–2.6,
+ChenXiao.Grauert.jetSplits,ChenXiao/Grauert.lean,354,2.1–2.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Grauert.noPower,ChenXiao/Grauert.lean,366,2.1–2.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Grauert.positiveLevi,ChenXiao/Grauert.lean,420,2.1–2.6,
+ChenXiao.Grauert.strictMixture,ChenXiao/Grauert.lean,534,2.1–2.6,
+ChenXiao.Grauert.Collar.cover,ChenXiao/Grauert.lean,560,2.1–2.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Grauert.Collar.separate,ChenXiao/Grauert.lean,567,2.1–2.6,
+ChenXiao.Grauert.Collar.paste,ChenXiao/Grauert.lean,572,2.1–2.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Grauert.glueMetric,ChenXiao/Grauert.lean,633,2.1–2.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Grauert.gap,ChenXiao/Grauert.lean,667,2.1–2.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Grauert.belowMono,ChenXiao/Grauert.lean,681,2.1–2.6,
+ChenXiao.Grauert.finiteBound,ChenXiao/Grauert.lean,687,2.1–2.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Grauert.minimalSingularities,ChenXiao/Grauert.lean,726,2.1–2.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Levi.completeSquare,ChenXiao/Levi.lean,23,3.4 (3.11),"Classical.choice, Quot.sound, propext"
+ChenXiao.Levi.horizontal,ChenXiao/Levi.lean,30,3.4 (3.11),"Classical.choice, Quot.sound, propext"
+ChenXiao.Levi.implicitIdentity,ChenXiao/Levi.lean,43,3.4 (3.11),"Classical.choice, Quot.sound, propext"
+ChenXiao.Levi.sq_nonneg,ChenXiao/Levi.lean,58,3.4 (3.11),
+ChenXiao.Levi.normTest,ChenXiao/Levi.lean,61,3.4 (3.11),"Classical.choice, Quot.sound, propext"
+ChenXiao.Levi.normTestIff,ChenXiao/Levi.lean,67,3.4 (3.11),"Classical.choice, Quot.sound, propext"
+ChenXiao.Levi.implicitTest,ChenXiao/Levi.lean,76,3.4 (3.11),"Classical.choice, Quot.sound, propext"
+ChenXiao.witness_iff,ChenXiao/Main.lean,56,1.1–1.2; 3.4–3.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.RadialData.profile,ChenXiao/Main.lean,99,1.1–1.2; 3.4–3.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.RadialData.metric,ChenXiao/Main.lean,117,1.1–1.2; 3.4–3.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.NormData.formula,ChenXiao/Main.lean,124,1.1–1.2; 3.4–3.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.NormData.exhaustion,ChenXiao/Main.lean,138,1.1–1.2; 3.4–3.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.lineCriterion,ChenXiao/Main.lean,145,1.1–1.2; 3.4–3.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.vectorCriterion,ChenXiao/Main.lean,151,1.1–1.2; 3.4–3.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.vectorNecessity,ChenXiao/Main.lean,157,1.1–1.2; 3.4–3.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.finiteReduction,ChenXiao/Main.lean,171,1.1–1.2; 3.4–3.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.boundedLine,ChenXiao/Main.lean,185,1.1–1.2; 3.4–3.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.boundedVector,ChenXiao/Main.lean,190,1.1–1.2; 3.4–3.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.chartExhaustion,ChenXiao/Main.lean,204,1.1–1.2; 3.4–3.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.exhaustionGap,ChenXiao/Main.lean,236,1.1–1.2; 3.4–3.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.theorem11,ChenXiao/Main.lean,243,1.1–1.2; 3.4–3.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.theorem12,ChenXiao/Main.lean,251,1.1–1.2; 3.4–3.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.nakano,ChenXiao/Main.lean,258,1.1–1.2; 3.4–3.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Analysis.Value.lt_iff,ChenXiao/Maximum.lean,24,1.3; 1.4,
+ChenXiao.Analysis.Value.weak,ChenXiao/Maximum.lean,31,1.3; 1.4,
+ChenXiao.Analysis.Value.eq_or_lt,ChenXiao/Maximum.lean,39,1.3; 1.4,
+ChenXiao.Analysis.finiteMax,ChenXiao/Maximum.lean,53,1.3; 1.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Analysis.openBelow,ChenXiao/Maximum.lean,74,1.3; 1.4,"Quot.sound, propext"
+ChenXiao.Analysis.compactMax,ChenXiao/Maximum.lean,83,1.3; 1.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Analysis.constant_compact,ChenXiao/Maximum.lean,107,1.3; 1.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Analysis.Resolution.descent,ChenXiao/Maximum.lean,162,1.3; 1.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Modification.ProperOnto.comp,ChenXiao/Modification.lean,37,4.1–4.2,"Quot.sound, propext"
+ChenXiao.Modification.sublevel_image,ChenXiao/Modification.lean,67,4.1–4.2,"Quot.sound, propext"
+ChenXiao.Modification.CutoffControl.rays,ChenXiao/Modification.lean,120,4.1–4.2,"Classical.choice, Quot.sound, propext"
+ChenXiao.Modification.cutoff_exhausts,ChenXiao/Modification.lean,134,4.1–4.2,"Quot.sound, propext"
+ChenXiao.Modification.invariance,ChenXiao/Modification.lean,173,4.1–4.2,"Classical.choice, Quot.sound, propext"
+ChenXiao.Modification.transferGap,ChenXiao/Modification.lean,207,4.1–4.2,"Classical.choice, Quot.sound, propext"
+ChenXiao.Modification.crossing_points,ChenXiao/Modification.lean,218,4.1–4.2,
+ChenXiao.Modification.split_support,ChenXiao/Modification.lean,232,4.1–4.2,
+ChenXiao.Modification.Charts.cover,ChenXiao/Modification.lean,281,4.1–4.2,"Classical.choice, Quot.sound, propext"
+ChenXiao.Modification.Charts.refineCompact,ChenXiao/Modification.lean,288,4.1–4.2,"Classical.choice, Quot.sound, propext"
+ChenXiao.Modification.Charts.connected,ChenXiao/Modification.lean,308,4.1–4.2,"Classical.choice, Quot.sound, propext"
+ChenXiao.Modification.Charts.hausdorff,ChenXiao/Modification.lean,324,4.1–4.2,"Classical.choice, Quot.sound, propext"
+ChenXiao.Modification.Charts.proper,ChenXiao/Modification.lean,333,4.1–4.2,"Classical.choice, Quot.sound, propext"
+ChenXiao.Modification.cycle_relation,ChenXiao/Modification.lean,419,4.1–4.2,
+ChenXiao.Modification.no_pairing,ChenXiao/Modification.lean,443,4.1–4.2,
+ChenXiao.Modification.hironaka,ChenXiao/Modification.lean,493,4.1–4.2,"Classical.choice, Quot.sound, propext"
+ChenXiao.Modification.theorem12,ChenXiao/Modification.lean,521,4.1–4.2,"Classical.choice, Quot.sound, propext"
+ChenXiao.Projective.Bundle.cancel,ChenXiao/Projective.lean,43,1.1; 3,
+ChenXiao.Projective.Bundle.unscale,ChenXiao/Projective.lean,51,1.1; 3,
+ChenXiao.Projective.Bundle.point_scale,ChenXiao/Projective.lean,109,1.1; 3,Quot.sound
+ChenXiao.Projective.Bundle.normalize_same,ChenXiao/Projective.lean,122,1.1; 3,
+ChenXiao.Projective.Bundle.projection_embed,ChenXiao/Projective.lean,140,1.1; 3,
+ChenXiao.Projective.Bundle.ratio_embed,ChenXiao/Projective.lean,142,1.1; 3,
+ChenXiao.Projective.Bundle.embed_ratio,ChenXiao/Projective.lean,147,1.1; 3,Quot.sound
+ChenXiao.Projective.Bundle.infinity_injective,ChenXiao/Projective.lean,182,1.1; 3,"Quot.sound, propext"
+ChenXiao.Projective.Bundle.infinity_iff,ChenXiao/Projective.lean,193,1.1; 3,Quot.sound
+ChenXiao.Projective.Bundle.ratio_extract,ChenXiao/Projective.lean,220,1.1; 3,Quot.sound
+ChenXiao.Projective.Bundle.left_inverse,ChenXiao/Projective.lean,227,1.1; 3,Quot.sound
+ChenXiao.Projective.Bundle.right_inverse,ChenXiao/Projective.lean,230,1.1; 3,Quot.sound
+ChenXiao.Projective.Bundle.projection_extract,ChenXiao/Projective.lean,233,1.1; 3,Quot.sound
+ChenXiao.Projective.Bundle.affine_bijection,ChenXiao/Projective.lean,237,1.1; 3,Quot.sound
+ChenXiao.Projective.Bundle.connected,ChenXiao/Projective.lean,247,1.1; 3,
+ChenXiao.Projective.complement_open,ChenXiao/Projective.lean,316,1.1; 3,"Quot.sound, propext"
+ChenXiao.Projective.quasi_projective,ChenXiao/Projective.lean,324,1.1; 3,"Quot.sound, propext"
+ChenXiao.Projective.geometry,ChenXiao/Projective.lean,330,1.1; 3,"Quot.sound, propext"
+ChenXiao.Radius.LevelData.rise,ChenXiao/Radius.lean,54,3.3–3.5,
+ChenXiao.Radius.LevelData.highBound,ChenXiao/Radius.lean,60,3.3–3.5,
+ChenXiao.Radius.LevelData.existsRoot,ChenXiao/Radius.lean,70,3.3–3.5,
+ChenXiao.Radius.LevelData.atRadius,ChenXiao/Radius.lean,86,3.3–3.5,Classical.choice
+ChenXiao.Radius.LevelData.above,ChenXiao/Radius.lean,89,3.3–3.5,
+ChenXiao.Radius.LevelData.below,ChenXiao/Radius.lean,96,3.3–3.5,
+ChenXiao.Radius.LevelData.belowIff,ChenXiao/Radius.lean,105,3.3–3.5,
+ChenXiao.Radius.LevelData.aboveIff,ChenXiao/Radius.lean,115,3.3–3.5,
+ChenXiao.Radius.LevelData.closedIff,ChenXiao/Radius.lean,125,3.3–3.5,
+ChenXiao.Radius.LevelData.unique,ChenXiao/Radius.lean,133,3.3–3.5,
+ChenXiao.Radius.LevelData.frame,ChenXiao/Radius.lean,139,3.3–3.5,Classical.choice
+ChenXiao.Radius.LevelData.transverse,ChenXiao/Radius.lean,144,3.3–3.5,
+ChenXiao.Radius.transportOpen,ChenXiao/Radius.lean,162,3.3–3.5,"Quot.sound, propext"
+ChenXiao.Radius.Circle.cone,ChenXiao/Radius.lean,199,3.3–3.5,
+ChenXiao.Radius.Circle.minorant,ChenXiao/Radius.lean,205,3.3–3.5,
+ChenXiao.Radius.Circle.increasing,ChenXiao/Radius.lean,211,3.3–3.5,
+ChenXiao.Radius.Circle.continuousEnvelope,ChenXiao/Radius.lean,215,3.3–3.5,
+ChenXiao.Radius.Circle.approaches,ChenXiao/Radius.lean,225,3.3–3.5,"Classical.choice, Quot.sound, propext"
+ChenXiao.Radius.Circle.boundMean,ChenXiao/Radius.lean,238,3.3–3.5,"Classical.choice, Quot.sound, propext"
+ChenXiao.Radius.Patch.estimate,ChenXiao/Radius.lean,298,3.3–3.5,
+ChenXiao.Radius.Polynomial.holder,ChenXiao/Radius.lean,351,3.3–3.5,
+ChenXiao.Radius.JetData.control,ChenXiao/Radius.lean,388,3.3–3.5,
+ChenXiao.Radius.Family.eqLevel,ChenXiao/Radius.lean,444,3.3–3.5,Classical.choice
+ChenXiao.Radius.Family.change,ChenXiao/Radius.lean,446,3.3–3.5,Classical.choice
+ChenXiao.Radius.Family.lower,ChenXiao/Radius.lean,450,3.3–3.5,"Classical.choice, Quot.sound, propext"
+ChenXiao.Radius.Family.upper,ChenXiao/Radius.lean,453,3.3–3.5,"Classical.choice, Quot.sound, propext"
+ChenXiao.Radius.Family.commonLower,ChenXiao/Radius.lean,457,3.3–3.5,"Classical.choice, Quot.sound, propext"
+ChenXiao.Radius.Family.barriers,ChenXiao/Radius.lean,476,3.3–3.5,"Classical.choice, Quot.sound, propext"
+ChenXiao.Radius.Family.bounded,ChenXiao/Radius.lean,497,3.3–3.5,"Classical.choice, Quot.sound, propext"
+ChenXiao.Radius.Family.regular,ChenXiao/Radius.lean,504,3.3–3.5,"Classical.choice, Quot.sound, propext"
+ChenXiao.Radius.Family.discComparison,ChenXiao/Radius.lean,520,3.3–3.5,Classical.choice
+ChenXiao.Radius.Family.radiusMean,ChenXiao/Radius.lean,529,3.3–3.5,"Classical.choice, Quot.sound, propext"
+ChenXiao.Radius.toWeights,ChenXiao/Radius.lean,564,3.3–3.5,"Classical.choice, Quot.sound, propext"
+ChenXiao.Radius.criterion,ChenXiao/Radius.lean,573,3.3–3.5,"Classical.choice, Quot.sound, propext"
+ChenXiao.Regularity.noAnalytic,ChenXiao/Regularity.lean,42,1.1; 3.4–3.6,
+ChenXiao.Regularity.Calculus.forget,ChenXiao/Regularity.lean,77,1.1; 3.4–3.6,
+ChenXiao.Regularity.Calculus.cOne,ChenXiao/Regularity.lean,93,1.1; 3.4–3.6,
+ChenXiao.Regularity.continuous,ChenXiao/Regularity.lean,111,1.1; 3.4–3.6,
+ChenXiao.Regularity.noStronger,ChenXiao/Regularity.lean,115,1.1; 3.4–3.6,
+ChenXiao.Regularity.Charts.strict,ChenXiao/Regularity.lean,131,1.1; 3.4–3.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Regularity.weights,ChenXiao/Regularity.lean,153,1.1; 3.4–3.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Regularity.theorem34,ChenXiao/Regularity.lean,161,1.1; 3.4–3.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Regularity.corollary36,ChenXiao/Regularity.lean,166,1.1; 3.4–3.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Regularity.analyticVector,ChenXiao/Regularity.lean,173,1.1; 3.4–3.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Regularity.threefold,ChenXiao/Regularity.lean,181,1.1; 3.4–3.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Residue.telescoping,ChenXiao/Residue.lean,24,2 (canonical case),
+ChenXiao.Residue.rearrange,ChenXiao/Residue.lean,29,2 (canonical case),
+ChenXiao.Residue.principalStar,ChenXiao/Residue.lean,72,2 (canonical case),"Classical.choice, Quot.sound, propext"
+ChenXiao.Residue.away,ChenXiao/Residue.lean,76,2 (canonical case),"Classical.choice, Quot.sound, propext"
+ChenXiao.Residue.diagonal,ChenXiao/Residue.lean,88,2 (canonical case),"Classical.choice, Quot.sound, propext"
+ChenXiao.Residue.holomorphicShift,ChenXiao/Residue.lean,93,2 (canonical case),"Classical.choice, Quot.sound, propext"
+ChenXiao.Residue.cocycle,ChenXiao/Residue.lean,107,2 (canonical case),"Classical.choice, Quot.sound, propext"
+ChenXiao.Residue.affineIdentity,ChenXiao/Residue.lean,118,2 (canonical case),"Classical.choice, Quot.sound, propext"
+ChenXiao.Residue.compose,ChenXiao/Residue.lean,123,2 (canonical case),"Classical.choice, Quot.sound, propext"
+ChenXiao.Residue.inverse,ChenXiao/Residue.lean,130,2 (canonical case),"Classical.choice, Quot.sound, propext"
+ChenXiao.Residue.differential,ChenXiao/Residue.lean,170,2 (canonical case),"Classical.choice, Quot.sound, propext"
+ChenXiao.Residue.nonsplit,ChenXiao/Residue.lean,200,2 (canonical case),"Classical.choice, Quot.sound, propext"
+ChenXiao.Residue.gap,ChenXiao/Residue.lean,230,2 (canonical case),"Classical.choice, Quot.sound, propext"
+ChenXiao.Results.Canonical.metricGap,ChenXiao/Results.lean,55,1.1–1.2,"Classical.choice, Quot.sound, propext"
+ChenXiao.Results.Canonical.theorem11,ChenXiao/Results.lean,61,1.1–1.2,"Classical.choice, Quot.sound, propext"
+ChenXiao.Results.Canonical.theorem12,ChenXiao/Results.lean,75,1.1–1.2,"Classical.choice, Quot.sound, propext"
+ChenXiao.Results.Pullback.has,ChenXiao/Results.lean,90,1.1–1.2,
+ChenXiao.Results.sectionProper,ChenXiao/Results.lean,103,1.1–1.2,"Classical.choice, Quot.sound, propext"
+ChenXiao.Results.productGap,ChenXiao/Results.lean,126,1.1–1.2,"Classical.choice, Quot.sound, propext"
+ChenXiao.Stein.region_eq,ChenXiao/Stein.lean,24,6.1–6.6,"Quot.sound, propext"
+ChenXiao.Stein.constantOnChain,ChenXiao/Stein.lean,33,6.1–6.6,
+ChenXiao.Stein.Chain.trans,ChenXiao/Stein.lean,40,6.1–6.6,
+ChenXiao.Stein.Chain.symm,ChenXiao/Stein.lean,46,6.1–6.6,
+ChenXiao.Stein.blockCovered,ChenXiao/Stein.lean,101,6.1–6.6,
+ChenXiao.Stein.closedBlockOfUnions,ChenXiao/Stein.lean,111,6.1–6.6,
+ChenXiao.Stein.compactBlocks,ChenXiao/Stein.lean,130,6.1–6.6,
+ChenXiao.Stein.Tower.saturated,ChenXiao/Stein.lean,169,6.1–6.6,
+ChenXiao.Stein.Tower.collapse,ChenXiao/Stein.lean,177,6.1–6.6,
+ChenXiao.Stein.Tower.compatibility,ChenXiao/Stein.lean,187,6.1–6.6,
+ChenXiao.Stein.Tower.extendRel,ChenXiao/Stein.lean,191,6.1–6.6,
+ChenXiao.Stein.Tower.factor,ChenXiao/Stein.lean,228,6.1–6.6,
+ChenXiao.Stein.Tower.pullback,ChenXiao/Stein.lean,229,6.1–6.6,
+ChenXiao.Stein.Tower.onto,ChenXiao/Stein.lean,230,6.1–6.6,
+ChenXiao.Stein.Tower.sameStage,ChenXiao/Stein.lean,233,6.1–6.6,"Quot.sound, propext"
+ChenXiao.Stein.Tower.patchEq,ChenXiao/Stein.lean,246,6.1–6.6,
+ChenXiao.Stein.Tower.preimagePatch,ChenXiao/Stein.lean,254,6.1–6.6,
+ChenXiao.Stein.Tower.sliceMono,ChenXiao/Stein.lean,260,6.1–6.6,
+ChenXiao.Stein.Tower.sliceUnion,ChenXiao/Stein.lean,265,6.1–6.6,
+ChenXiao.Stein.hullMap,ChenXiao/Stein.lean,287,6.1–6.6,
+ChenXiao.Stein.finiteBound,ChenXiao/Stein.lean,293,6.1–6.6,propext
+ChenXiao.Stein.Gluing.openPatch,ChenXiao/Stein.lean,345,6.1–6.6,"Quot.sound, propext"
+ChenXiao.Stein.Gluing.bounded,ChenXiao/Stein.lean,352,6.1–6.6,"Quot.sound, propext"
+ChenXiao.Stein.Gluing.openSlice,ChenXiao/Stein.lean,365,6.1–6.6,"Quot.sound, propext"
+ChenXiao.Stein.Gluing.steinSlice,ChenXiao/Stein.lean,368,6.1–6.6,"Quot.sound, propext"
+ChenXiao.Stein.Gluing.properOverStein,ChenXiao/Stein.lean,378,6.1–6.6,
+ChenXiao.Stein.properLimit,ChenXiao/Stein.lean,387,6.1–6.6,"Quot.sound, propext"
+ChenXiao.Stein.exhaustsLimit,ChenXiao/Stein.lean,397,6.1–6.6,
+ChenXiao.Stein.lemma62,ChenXiao/Stein.lean,409,6.1–6.6,"Quot.sound, propext"
+ChenXiao.Stein.restClosed,ChenXiao/Stein.lean,429,6.1–6.6,
+ChenXiao.Stein.compactOverList,ChenXiao/Stein.lean,442,6.1–6.6,"Quot.sound, propext"
+ChenXiao.Stein.LocalRules.shrink,ChenXiao/Stein.lean,575,6.1–6.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Stein.LocalRules.wallCompact,ChenXiao/Stein.lean,591,6.1–6.6,
+ChenXiao.Stein.LocalRules.tubeCompact,ChenXiao/Stein.lean,596,6.1–6.6,
+ChenXiao.Stein.LocalRules.compactHull,ChenXiao/Stein.lean,600,6.1–6.6,
+ChenXiao.Stein.LocalRules.closedCut,ChenXiao/Stein.lean,604,6.1–6.6,"Quot.sound, propext"
+ChenXiao.Stein.LocalRules.patchRule,ChenXiao/Stein.lean,613,6.1–6.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Stein.LocalRules.barrierRule,ChenXiao/Stein.lean,638,6.1–6.6,
+ChenXiao.Stein.LocalRules.finiteMeeting,ChenXiao/Stein.lean,645,6.1–6.6,"Quot.sound, propext"
+ChenXiao.Stein.chooseWall,ChenXiao/Stein.lean,660,6.1–6.6,"Quot.sound, propext"
+ChenXiao.Stein.subDescription,ChenXiao/Stein.lean,674,6.1–6.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Stein.continuousBarrier,ChenXiao/Stein.lean,685,6.1–6.6,"Quot.sound, propext"
+ChenXiao.Stein.lemma63,ChenXiao/Stein.lean,710,6.1–6.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Stein.relativeStages,ChenXiao/Stein.lean,778,6.1–6.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Stein.theorem61,ChenXiao/Stein.lean,794,6.1–6.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Stein.truncationStages,ChenXiao/Stein.lean,825,6.1–6.6,"Quot.sound, propext"
+ChenXiao.Stein.truncateExhaustion,ChenXiao/Stein.lean,836,6.1–6.6,"Quot.sound, propext"
+ChenXiao.Stein.theorem61Raw,ChenXiao/Stein.lean,856,6.1–6.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Stein.dimensionDichotomy,ChenXiao/Stein.lean,880,6.1–6.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Stein.corollary64,ChenXiao/Stein.lean,901,6.1–6.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Stein.corollary65,ChenXiao/Stein.lean,932,6.1–6.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Stein.factorization,ChenXiao/Stein.lean,991,6.1–6.6,Classical.choice
+ChenXiao.Stein.Reduction.linked,ChenXiao/Stein.lean,1013,6.1–6.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Stein.unionInFiber,ChenXiao/Stein.lean,1039,6.1–6.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Stein.finiteUnion,ChenXiao/Stein.lean,1045,6.1–6.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Stein.fiberUnion,ChenXiao/Stein.lean,1067,6.1–6.6,
+ChenXiao.Stein.maximalIff,ChenXiao/Stein.lean,1079,6.1–6.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Stein.corollary66,ChenXiao/Stein.lean,1104,6.1–6.6,"Classical.choice, Quot.sound, propext"
+ChenXiao.Surface.on_compact,ChenXiao/Surface.lean,37,5.1–5.4,
+ChenXiao.Surface.sublevels,ChenXiao/Surface.lean,41,5.1–5.4,
+ChenXiao.Surface.Projection.pullEx,ChenXiao/Surface.lean,60,5.1–5.4,
+ChenXiao.Surface.Projection.pushEx,ChenXiao/Surface.lean,66,5.1–5.4,
+ChenXiao.Surface.Projection.pull,ChenXiao/Surface.lean,75,5.1–5.4,
+ChenXiao.Surface.Projection.pullRegular,ChenXiao/Surface.lean,79,5.1–5.4,
+ChenXiao.Surface.factor,ChenXiao/Surface.lean,85,5.1–5.4,"Classical.choice, Quot.sound"
+ChenXiao.Surface.descent_iff,ChenXiao/Surface.lean,98,5.1–5.4,"Classical.choice, Quot.sound"
+ChenXiao.Surface.primitiveCoefficient,ChenXiao/Surface.lean,125,5.1–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Surface.stokesCancellation,ChenXiao/Surface.lean,149,5.1–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Surface.annulusVanishing,ChenXiao/Surface.lean,156,5.1–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Surface.Patches.growth,ChenXiao/Surface.lean,199,5.1–5.4,
+ChenXiao.Surface.Patches.exhausts,ChenXiao/Surface.lean,204,5.1–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Surface.Patches.adapted,ChenXiao/Surface.lean,216,5.1–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Surface.Energy.small,ChenXiao/Surface.lean,238,5.1–5.4,"Quot.sound, propext"
+ChenXiao.Surface.boundaryEstimate,ChenXiao/Surface.lean,261,5.1–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Surface.primitiveError,ChenXiao/Surface.lean,273,5.1–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Surface.meanGap,ChenXiao/Surface.lean,287,5.1–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Surface.CoareaData.small,ChenXiao/Surface.lean,340,5.1–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Surface.AnalysisStage.small,ChenXiao/Surface.lean,374,5.1–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Surface.avoidFinite,ChenXiao/Surface.lean,379,5.1–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Surface.Levels.avoid,ChenXiao/Surface.lean,414,5.1–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Surface.Cone.solve,ChenXiao/Surface.lean,443,5.1–5.4,
+ChenXiao.Surface.Separation.alternative,ChenXiao/Surface.lean,473,5.1–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Surface.smoothSurface,ChenXiao/Surface.lean,486,5.1–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Surface.Primitives.descend,ChenXiao/Surface.lean,534,5.1–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Surface.hull_preimage,ChenXiao/Surface.lean,575,5.1–5.4,
+ChenXiao.Surface.convexDescent,ChenXiao/Surface.lean,588,5.1–5.4,"Quot.sound, propext"
+ChenXiao.Surface.Flattening.result,ChenXiao/Surface.lean,619,5.1–5.4,
+ChenXiao.Surface.regularize,ChenXiao/Surface.lean,643,5.1–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Surface.normalSurface,ChenXiao/Surface.lean,668,5.1–5.4,"Classical.choice, Quot.sound, propext"
+ChenXiao.Surface.no_exhaustion_on_orbit,ChenXiao/Surface.lean,690,5.1–5.4,
+ChenXiao.Surface.nodalOrbit,ChenXiao/Surface.lean,700,5.1–5.4,
+ChenXiao.Surface.singularLine,ChenXiao/Surface.lean,725,5.1–5.4,
+ChenXiao.Surface.compactSingular,ChenXiao/Surface.lean,745,5.1–5.4,"Classical.choice, Quot.sound, propext"

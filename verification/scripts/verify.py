@@ -262,7 +262,7 @@ def main() -> int:
     print(f"Verified {labels} labels, {citations} bibliography keys, {links} local links, "
           f"source/PDF hashes, {releases} release/supporting files, "
           f"and {archived} unchanged archived files.")
-    print("Technical consistency checks passed; mathematical arguments are not mechanically verified.")
+    print("Manuscript consistency checks passed. Run verification/lean/verify.py separately for the partial Lean proofs.")
     return 0
 
 
